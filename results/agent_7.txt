@@ -1,0 +1,350 @@
+======================================================================
+  AGENT 7: Guidelines RAG (Iterative)
+  Guidelines RAG · Iterative · Standards-informed + review loop
+======================================================================
+
+[Step 1] Provide Python code to analyze.
+  Option A: Type a file path (e.g., my_script.py)
+  Option B: Type 'paste' to paste code directly
+
+  Your choice: 
+  Loaded 3529 characters from test_bad_code.py
+
+[Step 2] Validating code...
+  Code is valid Python. ✓
+
+[Step 3] Choose analysis mode:
+  (M) MANUAL — you pick which metrics to run. No LLM needed.
+  (A) AUTO   — LLM reads the code and picks metrics for you.
+
+  Your choice (M/A): INFO | Loading embedding model: BAAI/bge-base-en-v1.5
+INFO | HTTP Request: HEAD https://huggingface.co/BAAI/bge-base-en-v1.5/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-base-en-v1.5/a5beb1e3e68b9ab74eb54cfd186867f64f240e1a/modules.json "HTTP/1.1 200 OK"
+INFO | HTTP Request: HEAD https://huggingface.co/BAAI/bge-base-en-v1.5/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-base-en-v1.5/a5beb1e3e68b9ab74eb54cfd186867f64f240e1a/config_sentence_transformers.json "HTTP/1.1 200 OK"
+INFO | Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+INFO | HTTP Request: HEAD https://huggingface.co/BAAI/bge-base-en-v1.5/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-base-en-v1.5/a5beb1e3e68b9ab74eb54cfd186867f64f240e1a/config_sentence_transformers.json "HTTP/1.1 200 OK"
+INFO | HTTP Request: HEAD https://huggingface.co/BAAI/bge-base-en-v1.5/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-base-en-v1.5/a5beb1e3e68b9ab74eb54cfd186867f64f240e1a/README.md "HTTP/1.1 200 OK"
+INFO | HTTP Request: HEAD https://huggingface.co/BAAI/bge-base-en-v1.5/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-base-en-v1.5/a5beb1e3e68b9ab74eb54cfd186867f64f240e1a/modules.json "HTTP/1.1 200 OK"
+INFO | HTTP Request: HEAD https://huggingface.co/BAAI/bge-base-en-v1.5/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-base-en-v1.5/a5beb1e3e68b9ab74eb54cfd186867f64f240e1a/sentence_bert_config.json "HTTP/1.1 200 OK"
+INFO | HTTP Request: HEAD https://huggingface.co/BAAI/bge-base-en-v1.5/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+INFO | HTTP Request: HEAD https://huggingface.co/BAAI/bge-base-en-v1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-base-en-v1.5/a5beb1e3e68b9ab74eb54cfd186867f64f240e1a/config.json "HTTP/1.1 200 OK"
+
+======================================================================
+  AUTO MODE — Guidelines RAG + Iterative review loop
+======================================================================
+
+[RAG] Generating search query from code...
+[RAG] Query: Python code quality analysis os sys json pickle subprocess hashlib re unused_helper process_data badlyNamedFunction add_numbers mutable_default bare_except unsafe_deserialize run_command weak_hash get_user calculate_area_v1 calculate_area_v2 no_docs_function_a no_docs_function_b no_docs_function_c UndocumentedClass method_a method_b
+[RAG] Searching Guidelines RAG...
+[RAG] Loading Guidelines RAG...
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8523.18it/s]
+INFO | HTTP Request: HEAD https://huggingface.co/BAAI/bge-base-en-v1.5/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+INFO | HTTP Request: HEAD https://huggingface.co/BAAI/bge-base-en-v1.5/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+INFO | HTTP Request: HEAD https://huggingface.co/BAAI/bge-base-en-v1.5/resolve/main/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+INFO | HTTP Request: HEAD https://huggingface.co/BAAI/bge-base-en-v1.5/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+INFO | HTTP Request: HEAD https://huggingface.co/BAAI/bge-base-en-v1.5/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-base-en-v1.5/a5beb1e3e68b9ab74eb54cfd186867f64f240e1a/tokenizer_config.json "HTTP/1.1 200 OK"
+INFO | HTTP Request: HEAD https://huggingface.co/BAAI/bge-base-en-v1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-base-en-v1.5/a5beb1e3e68b9ab74eb54cfd186867f64f240e1a/config.json "HTTP/1.1 200 OK"
+INFO | HTTP Request: HEAD https://huggingface.co/BAAI/bge-base-en-v1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-base-en-v1.5/a5beb1e3e68b9ab74eb54cfd186867f64f240e1a/config.json "HTTP/1.1 200 OK"
+INFO | HTTP Request: HEAD https://huggingface.co/BAAI/bge-base-en-v1.5/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-base-en-v1.5/a5beb1e3e68b9ab74eb54cfd186867f64f240e1a/tokenizer_config.json "HTTP/1.1 200 OK"
+INFO | HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-base-en-v1.5/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO | HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-base-en-v1.5/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+INFO | HTTP Request: HEAD https://huggingface.co/BAAI/bge-base-en-v1.5/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-base-en-v1.5/a5beb1e3e68b9ab74eb54cfd186867f64f240e1a/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+INFO | HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-base-en-v1.5 "HTTP/1.1 200 OK"
+INFO | BM25 index built with 2230 documents
+INFO | BM25 index loaded (2230 documents)
+[RAG] Guidelines RAG loaded (2230 chunks)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.65it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.65it/s]
+INFO | Loading reranker: cross-encoder/ms-marco-MiniLM-L-6-v2
+INFO | No device provided, using mps
+INFO | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+INFO | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 404 Not Found"
+INFO | No modules.json found for cross-encoder/ms-marco-MiniLM-L-6-v2, initializing a new CrossEncoder model.
+INFO | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L-6-v2 "HTTP/1.1 307 Temporary Redirect"
+INFO | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+INFO | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+INFO | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/cross-encoder/ms-marco-MiniLM-L6-v2/c5ee24cb16019beea0893ab7796b1df96625c6b8/config.json "HTTP/1.1 200 OK"
+INFO | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-6-v2/resolve/main/adapter_config.json "HTTP/1.1 307 Temporary Redirect"
+INFO | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+INFO | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+INFO | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/cross-encoder/ms-marco-MiniLM-L6-v2/c5ee24cb16019beea0893ab7796b1df96625c6b8/config.json "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|██████████| 105/105 [00:00<00:00, 9728.55it/s]
+INFO | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-6-v2/resolve/main/processor_config.json "HTTP/1.1 307 Temporary Redirect"
+INFO | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+INFO | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+INFO | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+INFO | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-6-v2/resolve/main/video_preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+INFO | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/main/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+INFO | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+INFO | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+INFO | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+INFO | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/cross-encoder/ms-marco-MiniLM-L6-v2/c5ee24cb16019beea0893ab7796b1df96625c6b8/tokenizer_config.json "HTTP/1.1 200 OK"
+INFO | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+INFO | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/cross-encoder/ms-marco-MiniLM-L6-v2/c5ee24cb16019beea0893ab7796b1df96625c6b8/config.json "HTTP/1.1 200 OK"
+INFO | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+INFO | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/cross-encoder/ms-marco-MiniLM-L6-v2/c5ee24cb16019beea0893ab7796b1df96625c6b8/config.json "HTTP/1.1 200 OK"
+INFO | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+INFO | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/cross-encoder/ms-marco-MiniLM-L6-v2/c5ee24cb16019beea0893ab7796b1df96625c6b8/tokenizer_config.json "HTTP/1.1 200 OK"
+INFO | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L-6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+INFO | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L-6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+INFO | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.71it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.71it/s]
+[RAG] Guidelines search: 'Python code quality analysis os sys json pickle su...' → 5 chunks
+[RAG] Retrieved 2748 characters of guidelines context
+[RAG] Preview: [Source: bandit | Category: bandit]
+canned code base, triggered by encoutering ast.Call nodes. 
+
+## **B301: pickle** 
+
+Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue. 
+
+|ID|Name|Calls|Severity|
+|---|---|---|---|
+|B301|pickle|• pickle.lo...
+
+[P1] Asking LLM to select metrics (with Guidelines RAG context)...
+  Prompt length: 9660 characters
+[LLM] Sending to Hivemind (cyankiwi/Qwen3.5-9B-AWQ-BF16-INT4)...
+[LLM] Prompt length: 9660 characters
+[LLM] Received 694 characters from Hivemind
+
+  LLM response:
+  METRICS: M16, M2, M4, M5, M6, M7, M8, M9, M10, M13, M15
+REASONING: M16 is required. M2 and M4 are selected due to extreme nesting in `process_data` and general code quality issues. M5 covers PEP 8 violations like `badlyNamedFunction`. M6 detects unused imports (`re`) and functions (`unused_helper`). M7 identifies the duplicated `calculate_area` logic. M8 checks type hint correctness for `add_numbers`. M9 addresses the lack of docstrings in multiple functions and classes. M10 is triggered by `pic
+
+  Initial metrics: M16, M2, M4, M5, M6, M7, M8, M9, M10, M13, M15
+  Reasoning: M16 is required. M2 and M4 are selected due to extreme nesting in `process_data` and general code quality issues. M5 covers PEP 8 violations like `badlyNamedFunction`. M6 detects unused imports (`re`) and functions (`unused_helper`). M7 identifies the duplicated `calculate_area` logic. M8 checks type hint correctness for `add_numbers`. M9 addresses the lack of docstrings in multiple functions and classes. M10 is triggered by `pickle.loads`, `os.system`, `subprocess.call`, and SQL injection in `get_user`. M13 finds hardcoded secrets (`API_KEY`, `DB_PASSWORD`). M15 catches mutable default arguments and bare except blocks.
+
+======================================================================
+  ITERATION 1 of 5
+======================================================================
+
+[Run] Running 11 metrics: M16, M2, M4, M5, M6, M7, M8, M9, M10, M13, M15
+
+[RUN] Running 11 metrics: M16, M2, M4, M5, M6, M7, M8, M9, M10, M13, M15
+[RUN] Completed: 11, Errors: 0
+
+[Threshold] Evaluating all results...
+
+[THRESHOLD] Evaluating 11 metric results...
+[THRESHOLD] PASS: 2, WARN: 1, FAIL: 8
+
+======================================================================
+  THRESHOLD RESULTS (after iteration 1)
+======================================================================
+
+======================================================================
+M16 · Compilation Check  ✅ PASS
+======================================================================
+  Value: True
+
+  Findings (1 total):
+    1. File compiles successfully — valid Python syntax
+
+  Measure:
+    PASS: Compiles (exit 0, valid Python)
+    FAIL: SyntaxError (exit non-zero)
+
+  Source: Python Software Foundation (definitional)
+
+======================================================================
+M2 · Cognitive Complexity  ❌ FAIL
+======================================================================
+  Value: 98
+  functions_exceeding_15: 1
+  worst_function: {'name': 'process_data', 'score': 93}
+
+  Findings (17 total):
+    1. unused_helper — cognitive complexity 0 (line 16)
+    2. process_data — cognitive complexity 93 (line 19) [FAIL: > 30]
+    3. badlyNamedFunction — cognitive complexity 0 (line 67)
+    4. add_numbers — cognitive complexity 0 (line 72)
+    5. mutable_default — cognitive complexity 0 (line 77)
+    6. bare_except — cognitive complexity 1 (line 81)
+    7. unsafe_deserialize — cognitive complexity 0 (line 87)
+    8. run_command — cognitive complexity 0 (line 90)
+    9. weak_hash — cognitive complexity 0 (line 94)
+    10. get_user — cognitive complexity 0 (line 97)
+    11. calculate_area_v1 — cognitive complexity 2 (line 101)
+    12. calculate_area_v2 — cognitive complexity 2 (line 109)
+    13. no_docs_function_a — cognitive complexity 0 (line 117)
+    14. no_docs_function_b — cognitive complexity 0 (line 120)
+    15. no_docs_function_c — cognitive complexity 0 (line 123)
+    16. UndocumentedClass::method_a — cognitive complexity 0 (line 127)
+    17. UndocumentedClass::method_b — cognitive complexity 0 (line 129)
+
+  Measure:
+    PASS: All functions ≤ 15
+    WARN: Worst function 16–30
+    FAIL: Any function > 30
+
+  Source: Complexipy default 15 (Campbell 2016). WARN/FAIL tiers: thesis extension.
+
+======================================================================
+M4 · Pylint Aggregate Score  ⚠️  WARN
+======================================================================
+  Value: 5.66
+
+  Findings (44 total):
+    1. [Summary] convention: 25 · error: 0 · fatal: 0 · info: 0 · refactor: 6 · warning: 12
+    2. CONVENTION [C0116] missing-function-docstring — Missing function or method docstring (line 16, col 0 → line 16, col 17) [in: unused_helper] [confidence: HIGH]
+    3. CONVENTION [C0116] missing-function-docstring — Missing function or method docstring (line 19, col 0 → line 19, col 16) [in: process_data] [confidence: HIGH]
+    4. REFACTOR [R0913] too-many-arguments — Too many arguments (6/5) (line 19, col 0 → line 19, col 16) [in: process_data] [confidence: UNDEFINED]
+    5. REFACTOR [R0917] too-many-positional-arguments — Too many positional arguments (6/5) (line 19, col 0 → line 19, col 16) [in: process_data] [confidence: HIGH]
+    6. WARNING [W0621] redefined-outer-name — Redefining name 'result' from outer scope (line 75) (line 20, col 4 → line 20, col 10) [in: process_data] [confidence: UNDEFINED]
+    7. REFACTOR [R1702] too-many-nested-blocks — Too many nested blocks (10/5) (line 21, col 4 → line 63, col 35) [in: process_data] [confidence: UNDEFINED]
+    8. REFACTOR [R1702] too-many-nested-blocks — Too many nested blocks (8/5) (line 21, col 4 → line 63, col 35) [in: process_data] [confidence: UNDEFINED]
+    9. REFACTOR [R1702] too-many-nested-blocks — Too many nested blocks (8/5) (line 21, col 4 → line 63, col 35) [in: process_data] [confidence: UNDEFINED]
+    10. REFACTOR [R0912] too-many-branches — Too many branches (28/12) (line 19, col 0 → line 19, col 16) [in: process_data] [confidence: UNDEFINED]
+    11. CONVENTION [C0103] invalid-name — Constant name "x" doesn't conform to UPPER_CASE naming style (line 66, col 0 → line 66, col 1) [confidence: HIGH]
+    12. CONVENTION [C0321] multiple-statements — More than one statement on a single line (line 66, col 4 → line 66, col 7) [confidence: HIGH]
+    13. CONVENTION [C0103] invalid-name — Constant name "y" doesn't conform to UPPER_CASE naming style (line 66, col 4 → line 66, col 5) [confidence: HIGH]
+    14. CONVENTION [C0103] invalid-name — Constant name "z" doesn't conform to UPPER_CASE naming style (line 66, col 8 → line 66, col 9) [confidence: HIGH]
+    15. CONVENTION [C0116] missing-function-docstring — Missing function or method docstring (line 67, col 0 → line 67, col 22) [in: badlyNamedFunction] [confidence: HIGH]
+    16. CONVENTION [C0103] invalid-name — Function name "badlyNamedFunction" doesn't conform to snake_case naming style (line 67, col 0 → line 67, col 22) [in: badlyNamedFunction] [confidence: HIGH]
+    17. CONVENTION [C0415] import-outside-toplevel — Import outside toplevel (re) (line 68, col 4 → line 68, col 14) [in: badlyNamedFunction] [confidence: UNDEFINED]
+    18. WARNING [W0611] unused-import — Unused import re (line 68, col 4 → line 68, col 14) [in: badlyNamedFunction] [confidence: UNDEFINED]
+    19. WARNING [W0612] unused-variable — Unused variable 'l' (line 69, col 4 → line 69, col 5) [in: badlyNamedFunction] [confidence: UNDEFINED]
+    20. CONVENTION [C0116] missing-function-docstring — Missing function or method docstring (line 72, col 0 → line 72, col 15) [in: add_numbers] [confidence: HIGH]
+    21. CONVENTION [C0103] invalid-name — Constant name "result" doesn't conform to UPPER_CASE naming style (line 75, col 0 → line 75, col 6) [confidence: HIGH]
+    22. CONVENTION [C0116] missing-function-docstring — Missing function or method docstring (line 77, col 0 → line 77, col 19) [in: mutable_default] [confidence: HIGH]
+    23. WARNING [W0102] dangerous-default-value — Dangerous default value [] as argument (line 77, col 0 → line 77, col 19) [in: mutable_default] [confidence: UNDEFINED]
+    24. CONVENTION [C0116] missing-function-docstring — Missing function or method docstring (line 81, col 0 → line 81, col 15) [in: bare_except] [confidence: HIGH]
+    25. WARNING [W0621] redefined-outer-name — Redefining name 'x' from outer scope (line 66) (line 83, col 8 → line 83, col 9) [in: bare_except] [confidence: UNDEFINED]
+    26. WARNING [W0702] bare-except — No exception type(s) specified (line 84, col 4 → line 85, col 12) [in: bare_except] [confidence: HIGH]
+    27. WARNING [W0612] unused-variable — Unused variable 'x' (line 83, col 8 → line 83, col 9) [in: bare_except] [confidence: UNDEFINED]
+    28. CONVENTION [C0116] missing-function-docstring — Missing function or method docstring (line 87, col 0 → line 87, col 22) [in: unsafe_deserialize] [confidence: HIGH]
+    29. CONVENTION [C0116] missing-function-docstring — Missing function or method docstring (line 90, col 0 → line 90, col 15) [in: run_command] [confidence: HIGH]
+    30. CONVENTION [C0116] missing-function-docstring — Missing function or method docstring (line 94, col 0 → line 94, col 13) [in: weak_hash] [confidence: HIGH]
+    31. CONVENTION [C0116] missing-function-docstring — Missing function or method docstring (line 97, col 0 → line 97, col 12) [in: get_user] [confidence: HIGH]
+    32. CONVENTION [C0116] missing-function-docstring — Missing function or method docstring (line 101, col 0 → line 101, col 21) [in: calculate_area_v1] [confidence: HIGH]
+    33. CONVENTION [C0116] missing-function-docstring — Missing function or method docstring (line 109, col 0 → line 109, col 21) [in: calculate_area_v2] [confidence: HIGH]
+    34. CONVENTION [C0116] missing-function-docstring — Missing function or method docstring (line 117, col 0 → line 117, col 22) [in: no_docs_function_a] [confidence: HIGH]
+    35. WARNING [W0621] redefined-outer-name — Redefining name 'x' from outer scope (line 66) (line 117, col 23 → line 117, col 24) [in: no_docs_function_a] [confidence: UNDEFINED]
+    36. CONVENTION [C0116] missing-function-docstring — Missing function or method docstring (line 120, col 0 → line 120, col 22) [in: no_docs_function_b] [confidence: HIGH]
+    37. WARNING [W0621] redefined-outer-name — Redefining name 'x' from outer scope (line 66) (line 120, col 23 → line 120, col 24) [in: no_docs_function_b] [confidence: UNDEFINED]
+    38. WARNING [W0621] redefined-outer-name — Redefining name 'y' from outer scope (line 66) (line 120, col 26 → line 120, col 27) [in: no_docs_function_b] [confidence: UNDEFINED]
+    39. CONVENTION [C0116] missing-function-docstring — Missing function or method docstring (line 123, col 0 → line 123, col 22) [in: no_docs_function_c] [confidence: HIGH]
+    40. CONVENTION [C0115] missing-class-docstring — Missing class docstring (line 126, col 0 → line 126, col 23) [in: UndocumentedClass] [confidence: HIGH]
+    41. CONVENTION [C0116] missing-function-docstring — Missing function or method docstring (line 127, col 4 → line 127, col 16) [in: UndocumentedClass.method_a] [confidence: INFERENCE]
+    42. CONVENTION [C0116] missing-function-docstring — Missing function or method docstring (line 129, col 4 → line 129, col 16) [in: UndocumentedClass.method_b] [confidence: INFERENCE]
+    43. WARNING [W0611] unused-import — Unused import sys (line 7, col 0 → line 7, col 10) [confidence: UNDEFINED]
+    44. WARNING [W0611] unused-import — Unused import json (line 8, col 0 → line 8, col 11) [confidence: UNDEFINED]
+
+  Measure:
+    PASS: Score ≥ 8.0
+    WARN: Score 5.0 – 7.9
+    FAIL: Score < 5.0
+
+  Source: Pylint 0–10 scale. ≥8.0 from Django/NumPy/SciPy CI convention.
+
+======================================================================
+M5 · Style Violations (PEP 8)  ❌ FAIL
+======================================================================
+  Value: 4
+
+  Findings (5 total):
+    1. [Per-code summary] E702 (multiple-statements-on-one-line-semicolon): 2 (not auto-fixable) · E722 (bare-except): 1 (not auto-fixable) · E741 (ambiguous-variable-name): 1 (not auto-fixable)
+    2. E702 — Multiple statements on one line (semicolon) (line 66, col 4 → line 66, col 5)
+    3. E702 — Multiple statements on one line (semicolon) (line 66, col 8 → line 66, col 9)
+    4. E741 — Ambiguous variable name: `l` (line 69, col 5 → line 69, col 6)
+    5. E722 — Do not use bare `except` (line 84, col 5 → line 84, col 11)
+
+  Measure:
+    PASS: 0 violations
+    FAIL: Any violation
+
+  Source: PEP 8 specification
+
+======================================================================
+M6 · Dead Code  ❌ FAIL
+======================================================================
+  Value: 23
+
+  Findings (23 total):
+    1. test_bad_code.py:8: unused import 'json' (90% confidence)
+    2. test_bad_code.py:13: unused variable 'API_KEY' (60% confidence)
+    3. test_bad_code.py:14: unused variable 'DB_PASSWORD' (60% confidence)
+    4. test_bad_code.py:16: unused function 'unused_helper' (60% confidence)
+    5. test_bad_code.py:19: unused function 'process_data' (60% confidence)
+    6. test_bad_code.py:66: unused variable 'z' (60% confidence)
+    7. test_bad_code.py:67: unused function 'badlyNamedFunction' (60% confidence)
+    8. test_bad_code.py:68: unused import 're' (90% confidence)
+    9. test_bad_code.py:69: unused variable 'l' (60% confidence)
+    10. test_bad_code.py:77: unused function 'mutable_default' (60% confidence)
+    11. test_bad_code.py:81: unused function 'bare_except' (60% confidence)
+    12. test_bad_code.py:87: unused function 'unsafe_deserialize' (60% confidence)
+    13. test_bad_code.py:90: unused function 'run_command' (60% confidence)
+    14. test_bad_code.py:94: unused function 'weak_hash' (60% confidence)
+    15. test_bad_code.py:97: unused function 'get_user' (60% confidence)
+    16. test_bad_code.py:101: unused function 'calculate_area_v1' (60% confidence)
+    17. test_bad_code.py:109: unused function 'calculate_area_v2' (60% confidence)
+    18. test_bad_code.py:117: unused function 'no_docs_function_a' (60% confidence)
+    19. test_bad_code.py:120: unused function 'no_docs_function_b' (60% confidence)
+    20. test_bad_code.py:123: unused function 'no_docs_function_c' (60% confidence)
+    21. test_bad_code.py:126: unused class 'UndocumentedClass' (60% confidence)
+    22. test_bad_code.py:127: unused method 'method_a' (60% confidence)
+    23. test_bad_code.py:129: unused method 'method_b' (60% confidence)
+
+  Measure:
+    PASS: 0 unused items
+    FAIL: Any unused item (≥60% confidence)
+
+  Source: Vulture docs (60% confidence default)
+
+======================================================================
+M7 · Code Duplication  ✅ PASS
+======================================================================
+  Value: 0
+
+  No findings.
+
+  Measure:
+    PASS: 0 duplicate blocks
+    FAIL: Any duplicate block (≥4 similar lines)
+
+  Source: Pylint R0801 checker (--min-similarity-lines default 4)
+
+======================================================================
+M8 · Type Errors  ❌ FAIL
+======================================================================
+  Value: 2
+
+  Findings (2 total):
+    1. ERROR: test_bad_code.py:75: error: Argument 1 to "add_numbers" has incompatible type "str"; expected "int"  [arg-type]
+    2. ERROR: test_bad_code.py:75: error: Argument 2 to "add_numbers" has incompatible type "str"; expected "int"  [arg-type]
+
+  Measure:
+    PASS: 0 type errors
+    FAIL: Any type error
+
+  Source: PEP 484 + Mypy exit codes
+
+======================================================================
+M9 · Docstring Coverage  ❌ FAIL
+======================================================================
+  Value: 5.3
+
+  Findings (20 total):
+    1. [Summary] Total: 19, Covered: 1, Missing: 18, Coverage: 5.3%, Tool verdict: FAILED
+    2. MISSED: | unused_helper (L16)                                |                  MISSED |
+    3. MISSED: | process_data (L19)                                 |                  MISSED |

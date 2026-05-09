@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.egg-info/
+chroma_db/
+chroma_papers_db/
+benchmark_log.txt
+node_modules/

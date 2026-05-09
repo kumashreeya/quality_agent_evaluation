@@ -1,0 +1,394 @@
+======================================================================
+  AGENT 5: Brain Only (Iterative)
+  No RAG · Iterative · P3 review loop
+======================================================================
+
+[Step 1] Provide Python code to analyze.
+  Option A: Type a file path (e.g., my_script.py)
+  Option B: Type 'paste' to paste code directly
+
+  Your choice: 
+  Loaded 3529 characters from test_bad_code.py
+
+[Step 2] Validating code...
+  Code is valid Python. ✓
+
+[Step 3] Choose analysis mode:
+  (M) MANUAL — you pick which metrics to run. No LLM needed.
+  (A) AUTO   — LLM reads the code and picks metrics for you.
+
+  Your choice (M/A): 
+======================================================================
+  AUTO MODE — Brain Only + Iterative review loop
+======================================================================
+
+[P1] Asking LLM to select metrics...
+  Prompt length: 6740 characters
+[LLM] Sending to Hivemind (cyankiwi/Qwen3.5-9B-AWQ-BF16-INT4)...
+[LLM] Prompt length: 6740 characters
+[LLM] Received 513 characters from Hivemind
+
+  LLM response:
+  METRICS: M16, M4, M5, M6, M7, M8, M9, M10, M11, M12, M13, M15
+REASONING: M16 is required for syntax validation. M4, M5, and M6 are selected due to style violations, naming issues, and unused code. M7 detects the duplicated `calculate_area` functions. M8 checks the type error in `add_numbers`. M9 identifies the lack of docstrings. M10, M11, M12, and M13 are triggered by hardcoded secrets, unsafe deserialization, command injection, weak hashing, and SQL injection. M15 catches mutable defaults and 
+
+  Initial metrics: M16, M4, M5, M6, M7, M8, M9, M10, M11, M12, M13, M15
+  Reasoning: M16 is required for syntax validation. M4, M5, and M6 are selected due to style violations, naming issues, and unused code. M7 detects the duplicated `calculate_area` functions. M8 checks the type error in `add_numbers`. M9 identifies the lack of docstrings. M10, M11, M12, and M13 are triggered by hardcoded secrets, unsafe deserialization, command injection, weak hashing, and SQL injection. M15 catches mutable defaults and bare excepts.
+
+======================================================================
+  ITERATION 1 of 5
+======================================================================
+
+[Run] Running 12 metrics: M16, M4, M5, M6, M7, M8, M9, M10, M11, M12, M13, M15
+
+[RUN] Running 12 metrics: M16, M4, M5, M6, M7, M8, M9, M10, M11, M12, M13, M15
+[RUN] Completed: 12, Errors: 0
+
+[Threshold] Evaluating all results...
+
+[THRESHOLD] Evaluating 12 metric results...
+[THRESHOLD] PASS: 4, WARN: 1, FAIL: 7
+
+======================================================================
+  THRESHOLD RESULTS (after iteration 1)
+======================================================================
+
+======================================================================
+M16 · Compilation Check  ✅ PASS
+======================================================================
+  Value: True
+
+  Findings (1 total):
+    1. File compiles successfully — valid Python syntax
+
+  Measure:
+    PASS: Compiles (exit 0, valid Python)
+    FAIL: SyntaxError (exit non-zero)
+
+  Source: Python Software Foundation (definitional)
+
+======================================================================
+M4 · Pylint Aggregate Score  ⚠️  WARN
+======================================================================
+  Value: 5.66
+
+  Findings (44 total):
+    1. [Summary] convention: 25 · error: 0 · fatal: 0 · info: 0 · refactor: 6 · warning: 12
+    2. CONVENTION [C0116] missing-function-docstring — Missing function or method docstring (line 16, col 0 → line 16, col 17) [in: unused_helper] [confidence: HIGH]
+    3. CONVENTION [C0116] missing-function-docstring — Missing function or method docstring (line 19, col 0 → line 19, col 16) [in: process_data] [confidence: HIGH]
+    4. REFACTOR [R0913] too-many-arguments — Too many arguments (6/5) (line 19, col 0 → line 19, col 16) [in: process_data] [confidence: UNDEFINED]
+    5. REFACTOR [R0917] too-many-positional-arguments — Too many positional arguments (6/5) (line 19, col 0 → line 19, col 16) [in: process_data] [confidence: HIGH]
+    6. WARNING [W0621] redefined-outer-name — Redefining name 'result' from outer scope (line 75) (line 20, col 4 → line 20, col 10) [in: process_data] [confidence: UNDEFINED]
+    7. REFACTOR [R1702] too-many-nested-blocks — Too many nested blocks (10/5) (line 21, col 4 → line 63, col 35) [in: process_data] [confidence: UNDEFINED]
+    8. REFACTOR [R1702] too-many-nested-blocks — Too many nested blocks (8/5) (line 21, col 4 → line 63, col 35) [in: process_data] [confidence: UNDEFINED]
+    9. REFACTOR [R1702] too-many-nested-blocks — Too many nested blocks (8/5) (line 21, col 4 → line 63, col 35) [in: process_data] [confidence: UNDEFINED]
+    10. REFACTOR [R0912] too-many-branches — Too many branches (28/12) (line 19, col 0 → line 19, col 16) [in: process_data] [confidence: UNDEFINED]
+    11. CONVENTION [C0103] invalid-name — Constant name "x" doesn't conform to UPPER_CASE naming style (line 66, col 0 → line 66, col 1) [confidence: HIGH]
+    12. CONVENTION [C0321] multiple-statements — More than one statement on a single line (line 66, col 4 → line 66, col 7) [confidence: HIGH]
+    13. CONVENTION [C0103] invalid-name — Constant name "y" doesn't conform to UPPER_CASE naming style (line 66, col 4 → line 66, col 5) [confidence: HIGH]
+    14. CONVENTION [C0103] invalid-name — Constant name "z" doesn't conform to UPPER_CASE naming style (line 66, col 8 → line 66, col 9) [confidence: HIGH]
+    15. CONVENTION [C0116] missing-function-docstring — Missing function or method docstring (line 67, col 0 → line 67, col 22) [in: badlyNamedFunction] [confidence: HIGH]
+    16. CONVENTION [C0103] invalid-name — Function name "badlyNamedFunction" doesn't conform to snake_case naming style (line 67, col 0 → line 67, col 22) [in: badlyNamedFunction] [confidence: HIGH]
+    17. CONVENTION [C0415] import-outside-toplevel — Import outside toplevel (re) (line 68, col 4 → line 68, col 14) [in: badlyNamedFunction] [confidence: UNDEFINED]
+    18. WARNING [W0611] unused-import — Unused import re (line 68, col 4 → line 68, col 14) [in: badlyNamedFunction] [confidence: UNDEFINED]
+    19. WARNING [W0612] unused-variable — Unused variable 'l' (line 69, col 4 → line 69, col 5) [in: badlyNamedFunction] [confidence: UNDEFINED]
+    20. CONVENTION [C0116] missing-function-docstring — Missing function or method docstring (line 72, col 0 → line 72, col 15) [in: add_numbers] [confidence: HIGH]
+    21. CONVENTION [C0103] invalid-name — Constant name "result" doesn't conform to UPPER_CASE naming style (line 75, col 0 → line 75, col 6) [confidence: HIGH]
+    22. CONVENTION [C0116] missing-function-docstring — Missing function or method docstring (line 77, col 0 → line 77, col 19) [in: mutable_default] [confidence: HIGH]
+    23. WARNING [W0102] dangerous-default-value — Dangerous default value [] as argument (line 77, col 0 → line 77, col 19) [in: mutable_default] [confidence: UNDEFINED]
+    24. CONVENTION [C0116] missing-function-docstring — Missing function or method docstring (line 81, col 0 → line 81, col 15) [in: bare_except] [confidence: HIGH]
+    25. WARNING [W0621] redefined-outer-name — Redefining name 'x' from outer scope (line 66) (line 83, col 8 → line 83, col 9) [in: bare_except] [confidence: UNDEFINED]
+    26. WARNING [W0702] bare-except — No exception type(s) specified (line 84, col 4 → line 85, col 12) [in: bare_except] [confidence: HIGH]
+    27. WARNING [W0612] unused-variable — Unused variable 'x' (line 83, col 8 → line 83, col 9) [in: bare_except] [confidence: UNDEFINED]
+    28. CONVENTION [C0116] missing-function-docstring — Missing function or method docstring (line 87, col 0 → line 87, col 22) [in: unsafe_deserialize] [confidence: HIGH]
+    29. CONVENTION [C0116] missing-function-docstring — Missing function or method docstring (line 90, col 0 → line 90, col 15) [in: run_command] [confidence: HIGH]
+    30. CONVENTION [C0116] missing-function-docstring — Missing function or method docstring (line 94, col 0 → line 94, col 13) [in: weak_hash] [confidence: HIGH]
+    31. CONVENTION [C0116] missing-function-docstring — Missing function or method docstring (line 97, col 0 → line 97, col 12) [in: get_user] [confidence: HIGH]
+    32. CONVENTION [C0116] missing-function-docstring — Missing function or method docstring (line 101, col 0 → line 101, col 21) [in: calculate_area_v1] [confidence: HIGH]
+    33. CONVENTION [C0116] missing-function-docstring — Missing function or method docstring (line 109, col 0 → line 109, col 21) [in: calculate_area_v2] [confidence: HIGH]
+    34. CONVENTION [C0116] missing-function-docstring — Missing function or method docstring (line 117, col 0 → line 117, col 22) [in: no_docs_function_a] [confidence: HIGH]
+    35. WARNING [W0621] redefined-outer-name — Redefining name 'x' from outer scope (line 66) (line 117, col 23 → line 117, col 24) [in: no_docs_function_a] [confidence: UNDEFINED]
+    36. CONVENTION [C0116] missing-function-docstring — Missing function or method docstring (line 120, col 0 → line 120, col 22) [in: no_docs_function_b] [confidence: HIGH]
+    37. WARNING [W0621] redefined-outer-name — Redefining name 'x' from outer scope (line 66) (line 120, col 23 → line 120, col 24) [in: no_docs_function_b] [confidence: UNDEFINED]
+    38. WARNING [W0621] redefined-outer-name — Redefining name 'y' from outer scope (line 66) (line 120, col 26 → line 120, col 27) [in: no_docs_function_b] [confidence: UNDEFINED]
+    39. CONVENTION [C0116] missing-function-docstring — Missing function or method docstring (line 123, col 0 → line 123, col 22) [in: no_docs_function_c] [confidence: HIGH]
+    40. CONVENTION [C0115] missing-class-docstring — Missing class docstring (line 126, col 0 → line 126, col 23) [in: UndocumentedClass] [confidence: HIGH]
+    41. CONVENTION [C0116] missing-function-docstring — Missing function or method docstring (line 127, col 4 → line 127, col 16) [in: UndocumentedClass.method_a] [confidence: INFERENCE]
+    42. CONVENTION [C0116] missing-function-docstring — Missing function or method docstring (line 129, col 4 → line 129, col 16) [in: UndocumentedClass.method_b] [confidence: INFERENCE]
+    43. WARNING [W0611] unused-import — Unused import sys (line 7, col 0 → line 7, col 10) [confidence: UNDEFINED]
+    44. WARNING [W0611] unused-import — Unused import json (line 8, col 0 → line 8, col 11) [confidence: UNDEFINED]
+
+  Measure:
+    PASS: Score ≥ 8.0
+    WARN: Score 5.0 – 7.9
+    FAIL: Score < 5.0
+
+  Source: Pylint 0–10 scale. ≥8.0 from Django/NumPy/SciPy CI convention.
+
+======================================================================
+M5 · Style Violations (PEP 8)  ❌ FAIL
+======================================================================
+  Value: 4
+
+  Findings (5 total):
+    1. [Per-code summary] E702 (multiple-statements-on-one-line-semicolon): 2 (not auto-fixable) · E722 (bare-except): 1 (not auto-fixable) · E741 (ambiguous-variable-name): 1 (not auto-fixable)
+    2. E702 — Multiple statements on one line (semicolon) (line 66, col 4 → line 66, col 5)
+    3. E702 — Multiple statements on one line (semicolon) (line 66, col 8 → line 66, col 9)
+    4. E741 — Ambiguous variable name: `l` (line 69, col 5 → line 69, col 6)
+    5. E722 — Do not use bare `except` (line 84, col 5 → line 84, col 11)
+
+  Measure:
+    PASS: 0 violations
+    FAIL: Any violation
+
+  Source: PEP 8 specification
+
+======================================================================
+M6 · Dead Code  ❌ FAIL
+======================================================================
+  Value: 23
+
+  Findings (23 total):
+    1. test_bad_code.py:8: unused import 'json' (90% confidence)
+    2. test_bad_code.py:13: unused variable 'API_KEY' (60% confidence)
+    3. test_bad_code.py:14: unused variable 'DB_PASSWORD' (60% confidence)
+    4. test_bad_code.py:16: unused function 'unused_helper' (60% confidence)
+    5. test_bad_code.py:19: unused function 'process_data' (60% confidence)
+    6. test_bad_code.py:66: unused variable 'z' (60% confidence)
+    7. test_bad_code.py:67: unused function 'badlyNamedFunction' (60% confidence)
+    8. test_bad_code.py:68: unused import 're' (90% confidence)
+    9. test_bad_code.py:69: unused variable 'l' (60% confidence)
+    10. test_bad_code.py:77: unused function 'mutable_default' (60% confidence)
+    11. test_bad_code.py:81: unused function 'bare_except' (60% confidence)
+    12. test_bad_code.py:87: unused function 'unsafe_deserialize' (60% confidence)
+    13. test_bad_code.py:90: unused function 'run_command' (60% confidence)
+    14. test_bad_code.py:94: unused function 'weak_hash' (60% confidence)
+    15. test_bad_code.py:97: unused function 'get_user' (60% confidence)
+    16. test_bad_code.py:101: unused function 'calculate_area_v1' (60% confidence)
+    17. test_bad_code.py:109: unused function 'calculate_area_v2' (60% confidence)
+    18. test_bad_code.py:117: unused function 'no_docs_function_a' (60% confidence)
+    19. test_bad_code.py:120: unused function 'no_docs_function_b' (60% confidence)
+    20. test_bad_code.py:123: unused function 'no_docs_function_c' (60% confidence)
+    21. test_bad_code.py:126: unused class 'UndocumentedClass' (60% confidence)
+    22. test_bad_code.py:127: unused method 'method_a' (60% confidence)
+    23. test_bad_code.py:129: unused method 'method_b' (60% confidence)
+
+  Measure:
+    PASS: 0 unused items
+    FAIL: Any unused item (≥60% confidence)
+
+  Source: Vulture docs (60% confidence default)
+
+======================================================================
+M7 · Code Duplication  ✅ PASS
+======================================================================
+  Value: 0
+
+  No findings.
+
+  Measure:
+    PASS: 0 duplicate blocks
+    FAIL: Any duplicate block (≥4 similar lines)
+
+  Source: Pylint R0801 checker (--min-similarity-lines default 4)
+
+======================================================================
+M8 · Type Errors  ❌ FAIL
+======================================================================
+  Value: 2
+
+  Findings (2 total):
+    1. ERROR: test_bad_code.py:75: error: Argument 1 to "add_numbers" has incompatible type "str"; expected "int"  [arg-type]
+    2. ERROR: test_bad_code.py:75: error: Argument 2 to "add_numbers" has incompatible type "str"; expected "int"  [arg-type]
+
+  Measure:
+    PASS: 0 type errors
+    FAIL: Any type error
+
+  Source: PEP 484 + Mypy exit codes
+
+======================================================================
+M9 · Docstring Coverage  ❌ FAIL
+======================================================================
+  Value: 5.3
+
+  Findings (20 total):
+    1. [Summary] Total: 19, Covered: 1, Missing: 18, Coverage: 5.3%, Tool verdict: FAILED
+    2. MISSED: | unused_helper (L16)                                |                  MISSED |
+    3. MISSED: | process_data (L19)                                 |                  MISSED |
+    4. MISSED: | badlyNamedFunction (L67)                           |                  MISSED |
+    5. MISSED: | add_numbers (L72)                                  |                  MISSED |
+    6. MISSED: | mutable_default (L77)                              |                  MISSED |
+    7. MISSED: | bare_except (L81)                                  |                  MISSED |
+    8. MISSED: | unsafe_deserialize (L87)                           |                  MISSED |
+    9. MISSED: | run_command (L90)                                  |                  MISSED |
+    10. MISSED: | weak_hash (L94)                                    |                  MISSED |
+    11. MISSED: | get_user (L97)                                     |                  MISSED |
+    12. MISSED: | calculate_area_v1 (L101)                           |                  MISSED |
+    13. MISSED: | calculate_area_v2 (L109)                           |                  MISSED |
+    14. MISSED: | no_docs_function_a (L117)                          |                  MISSED |
+    15. MISSED: | no_docs_function_b (L120)                          |                  MISSED |
+    16. MISSED: | no_docs_function_c (L123)                          |                  MISSED |
+    17. MISSED: | UndocumentedClass (L126)                           |                  MISSED |
+    18. MISSED: | UndocumentedClass.method_a (L127)                  |                  MISSED |
+    19. MISSED: | UndocumentedClass.method_b (L129)                  |                  MISSED |
+    20. COVERED: | test_bad_code.py (module)                          |                 COVERED |
+
+  Measure:
+    PASS: Coverage ≥ 80%
+    WARN: Coverage 50–79%
+    FAIL: Coverage < 50%
+
+  Source: Interrogate --fail-under default (80%). WARN/FAIL tiers: thesis extension.
+
+======================================================================
+M10 · Bandit Security Findings  ❌ FAIL
+======================================================================
+  Value: 9
+  by_severity: {'HIGH': 3, 'MEDIUM': 2, 'LOW': 4}
+
+  Findings (9 total):
+    1. B403 (blacklist) LOW (confidence: HIGH) — Consider possible security implications associated with pickle module. (line 9, col 0) [CWE-502] [ref: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_imports.html#b403-import-pickle] [code: 8 import json]
+    2. B404 (blacklist) LOW (confidence: HIGH) — Consider possible security implications associated with the subprocess module. (line 10, col 0) [CWE-78] [ref: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_imports.html#b404-import-subprocess] [code: 9 import pickle]
+    3. B105 (hardcoded_password_string) LOW (confidence: MEDIUM) — Possible hardcoded password: 'super_secret_password_123' (line 14, col 14) [CWE-259] [ref: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html] [code: 13 API_KEY = "sk-1234567890abcdef1234567890abcdef"]
+    4. B110 (try_except_pass) LOW (confidence: HIGH) — Try, Except, Pass detected. (line 84, col 4) [CWE-703] [ref: https://bandit.readthedocs.io/en/1.9.4/plugins/b110_try_except_pass.html] [code: 83         x = 1 / 0]
+    5. B301 (blacklist) MEDIUM (confidence: HIGH) — Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue. (line 88, col 11) [CWE-502] [ref: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b301-pickle] [code: 87 def unsafe_deserialize(data):]
+    6. B605 (start_process_with_a_shell) HIGH (confidence: HIGH) — Starting a process with a shell, possible injection detected, security issue. (line 91, col 4) [CWE-78] [ref: https://bandit.readthedocs.io/en/1.9.4/plugins/b605_start_process_with_a_shell.html] [code: 90 def run_command(user_input):]
+    7. B602 (subprocess_popen_with_shell_equals_true) HIGH (confidence: HIGH) — subprocess call with shell=True identified, security issue. (line 92, col 4) [CWE-78] [ref: https://bandit.readthedocs.io/en/1.9.4/plugins/b602_subprocess_popen_with_shell_equals_true.html] [code: 91     os.system(user_input)]
+    8. B324 (hashlib) HIGH (confidence: HIGH) — Use of weak MD5 hash for security. Consider usedforsecurity=False (line 95, col 11) [CWE-327] [ref: https://bandit.readthedocs.io/en/1.9.4/plugins/b324_hashlib.html] [code: 94 def weak_hash(password):]
+    9. B608 (hardcoded_sql_expressions) MEDIUM (confidence: LOW) — Possible SQL injection vector through string-based query construction. (line 98, col 12) [CWE-89] [ref: https://bandit.readthedocs.io/en/1.9.4/plugins/b608_hardcoded_sql_expressions.html] [code: 97 def get_user(db, username):]
+
+  Measure:
+    PASS: 0 HIGH + 0 MEDIUM findings
+    WARN: 0 HIGH, ≤3 MEDIUM, or any LOW only
+    FAIL: Any HIGH, or > 3 MEDIUM
+
+  Source: Bandit severity (tool-native). Gate composition: thesis-designed.
+
+======================================================================
+M11 · Semgrep Security Patterns  ✅ PASS
+======================================================================
+  Value: 0
+  by_severity: {'INFO': 0, 'WARNING': 0, 'ERROR': 0}
+
+  No findings.
+
+  Measure:
+    PASS: 0 ERROR + 0 WARNING
+    WARN: ≤3 WARNING, 0 ERROR
+    FAIL: Any ERROR, or > 3 WARNING
+
+  Source: Semgrep per-rule severity (tool-native). Gate composition: thesis-designed.
+
+======================================================================
+M12 · OWASP Top 10 Hits  ✅ PASS
+======================================================================
+  Value: 0
+
+  No findings.
+
+  Measure:
+    PASS: 0 OWASP Top 10 hits
+    FAIL: Any OWASP Top 10 hit
+
+  Source: OWASP Top 10 2025
+
+======================================================================
+M13 · Hardcoded Secrets  ❌ FAIL
+======================================================================
+  Value: 2
+
+  Findings (3 total):
+    1. [Scan config] 27 detector plugins, 11 filters active
+    2. Secret Keyword — detected at line 13 (test_bad_code.py) [hash: 1043071fb8eddffe...] [verified: False]
+    3. Secret Keyword — detected at line 14 (test_bad_code.py) [hash: c4fc9aa3172c6c07...] [verified: False]
+
+  Measure:
+    PASS: 0 secrets detected
+    FAIL: Any secret detected
+
+  Source: OWASP A07:2021 + CWE-798
+
+======================================================================
+M15 · Bug-Prone Patterns (Bugbear)  ❌ FAIL
+======================================================================
+  Value: 1
+
+  Findings (2 total):
+    1. [Per-code summary] B006 (mutable-argument-default): 1 (not auto-fixable)
+    2. B006 — Do not use mutable data structures for argument defaults (line 77, col 27 → line 77, col 29) [fix available]
+
+  Measure:
+    PASS: 0 bug-prone patterns
+    FAIL: Any bug-prone pattern
+
+  Source: flake8-bugbear docs (Łukasz Langa 2016)
+
+======================================================================
+SUMMARY
+======================================================================
+  ✅ PASS: 4 (M16, M7, M11, M12)
+  ⚠️  WARN: 1 (M4)
+  ❌ FAIL: 7 (M5, M6, M8, M9, M10, M13, M15)
+
+[P2] Generating full report...
+  Report prompt length: 21596 characters
+[LLM] Sending to Hivemind (cyankiwi/Qwen3.5-9B-AWQ-BF16-INT4)...
+[LLM] Prompt length: 21596 characters
+Traceback (most recent call last):
+  File "/Users/shreeyakalidindi/Desktop/quality_agent/agent_5_brain_iterative.py", line 1240, in <module>
+    interactive()
+    ~~~~~~~~~~~^^
+  File "/Users/shreeyakalidindi/Desktop/quality_agent/agent_5_brain_iterative.py", line 1030, in interactive
+    run_auto_interactive(code, filepath)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/shreeyakalidindi/Desktop/quality_agent/agent_5_brain_iterative.py", line 1166, in run_auto_interactive
+    report = call_llm(report_prompt)
+  File "/Users/shreeyakalidindi/Desktop/quality_agent/config.py", line 94, in call_llm
+    return _call_hivemind(prompt)
+  File "/Users/shreeyakalidindi/Desktop/quality_agent/config.py", line 150, in _call_hivemind
+    response = requests.post(
+        url,
+    ...<2 lines>...
+        timeout=config["timeout"]
+    )
+  File "/Users/shreeyakalidindi/Desktop/quality_agent/venv/lib/python3.13/site-packages/requests/api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+  File "/Users/shreeyakalidindi/Desktop/quality_agent/venv/lib/python3.13/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shreeyakalidindi/Desktop/quality_agent/venv/lib/python3.13/site-packages/requests/sessions.py", line 592, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/shreeyakalidindi/Desktop/quality_agent/venv/lib/python3.13/site-packages/requests/sessions.py", line 706, in send
+    r = adapter.send(request, **kwargs)
+  File "/Users/shreeyakalidindi/Desktop/quality_agent/venv/lib/python3.13/site-packages/requests/adapters.py", line 645, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/Users/shreeyakalidindi/Desktop/quality_agent/venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 716, in urlopen
+    httplib_response = self._make_request(
+        conn,
+    ...<5 lines>...
+        chunked=chunked,
+    )
+  File "/Users/shreeyakalidindi/Desktop/quality_agent/venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 468, in _make_request
+    six.raise_from(e, None)
+    ~~~~~~~~~~~~~~^^^^^^^^^
+  File "<string>", line 3, in raise_from
+  File "/Users/shreeyakalidindi/Desktop/quality_agent/venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 463, in _make_request
+    httplib_response = conn.getresponse()
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1430, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 292, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+KeyboardInterrupt

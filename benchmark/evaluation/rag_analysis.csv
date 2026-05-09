@@ -1,0 +1,17 @@
+metric,fail_count,brain_recall,papers_recall,guidelines_recall,dual_recall,best_rag,rag_improvement,rag_helped
+M1,3,0.0,0.0,0.0,0.0,papers,0.0,False
+M2,20,0.5,0.35,0.85,0.55,guidelines,0.35,True
+M3,0,,,,,,,
+M4,12,1.0,0.9167,0.8333,0.8333,papers,-0.0833,False
+M5,36,1.0,0.8889,0.9167,0.8611,guidelines,-0.0833,False
+M6,94,0.3085,0.4574,0.4681,0.4894,dual,0.1809,True
+M7,0,,,,,,,
+M8,40,0.1,0.1,0.1,0.2,dual,0.1,True
+M9,73,0.3425,0.7123,0.2877,0.5205,papers,0.3698,True
+M10,49,0.9796,1.0,1.0,1.0,papers,0.0204,True
+M11,0,,,,,,,
+M12,0,,,,,,,
+M13,19,1.0,0.9474,0.7368,0.8421,papers,-0.0526,False
+M14,0,,,,,,,
+M15,29,1.0,0.8966,0.8621,0.8276,papers,-0.1034,False
+M16,0,,,,,,,

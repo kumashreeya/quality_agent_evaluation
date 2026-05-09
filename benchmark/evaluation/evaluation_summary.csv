@@ -1,0 +1,9 @@
+agent,name,mode,rag,micro_precision,micro_recall,micro_f1,macro_precision,macro_recall,macro_f1,avg_metrics,avg_iterations,tp,fp,fn
+agent_1_brain,A1 Brain,single_pass,none,0.3732,0.5653,0.4496,0.3577,0.5186,0.4137,6.0,1.0,212,356,163
+agent_2_papers_rag,A2 Papers RAG,single_pass,papers,0.4172,0.6453,0.5068,0.403,0.5977,0.4683,6.1,1.0,242,338,133
+agent_3_guidelines_rag,A3 Guidelines RAG,single_pass,guidelines,0.4214,0.5787,0.4876,0.4134,0.5314,0.4528,5.4,1.0,217,298,158
+agent_4_dual_rag,A4 Dual RAG,single_pass,dual,0.4267,0.6213,0.506,0.4143,0.5746,0.4682,5.7,1.0,233,313,142
+agent_5_brain_iterative,A5 Brain Iter,iterative,none,0.276,0.968,0.4296,0.269,0.9184,0.4064,13.8,4.4,363,952,12
+agent_6_papers_rag_iterative,A6 Papers Iter,iterative,papers,0.2735,0.9787,0.4275,0.2751,0.9553,0.4131,14.1,4.1,367,975,8
+agent_7_guidelines_rag_iterative,A7 Guidelines Iter,iterative,guidelines,0.2785,0.9307,0.4287,0.2709,0.8825,0.4024,13.2,4.3,349,904,26
+agent_8_dual_rag_iterative,A8 Dual Iter,iterative,dual,0.2722,0.9733,0.4254,0.2683,0.957,0.4087,14.1,4.4,365,976,10

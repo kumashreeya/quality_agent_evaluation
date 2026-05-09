@@ -1,0 +1,226 @@
+[
+  {
+    "file": "bandit.pdf",
+    "category": "bandit",
+    "subcategory": "",
+    "chunks": 223,
+    "chars": 82874
+  },
+  {
+    "file": "flake8.pdf",
+    "category": "flake8",
+    "subcategory": "",
+    "chunks": 75,
+    "chars": 32181
+  },
+  {
+    "file": "owasp_a01_broken_access_control.pdf",
+    "category": "security",
+    "subcategory": "",
+    "chunks": 14,
+    "chars": 5693
+  },
+  {
+    "file": "owasp_a02_security_misconfiguration.pdf",
+    "category": "security",
+    "subcategory": "",
+    "chunks": 14,
+    "chars": 5978
+  },
+  {
+    "file": "owasp_a03_supply_chain_failures.pdf",
+    "category": "security",
+    "subcategory": "",
+    "chunks": 28,
+    "chars": 10467
+  },
+  {
+    "file": "owasp_a04_cryptographic_failures.pdf",
+    "category": "security",
+    "subcategory": "",
+    "chunks": 22,
+    "chars": 8871
+  },
+  {
+    "file": "owasp_a05_injection.pdf",
+    "category": "security",
+    "subcategory": "",
+    "chunks": 18,
+    "chars": 5986
+  },
+  {
+    "file": "owasp_a06_insecure_design.pdf",
+    "category": "security",
+    "subcategory": "",
+    "chunks": 25,
+    "chars": 8735
+  },
+  {
+    "file": "owasp_a07_authentication_failures.pdf",
+    "category": "security",
+    "subcategory": "",
+    "chunks": 18,
+    "chars": 6797
+  },
+  {
+    "file": "owasp_a08_data_integrity_failures.pdf",
+    "category": "security",
+    "subcategory": "",
+    "chunks": 17,
+    "chars": 6449
+  },
+  {
+    "file": "owasp_a09_logging_monitoring_failures.pdf",
+    "category": "security",
+    "subcategory": "",
+    "chunks": 22,
+    "chars": 8520
+  },
+  {
+    "file": "owasp_a10_exception_mishandling.pdf",
+    "category": "security",
+    "subcategory": "",
+    "chunks": 21,
+    "chars": 7551
+  },
+  {
+    "file": "python_google_styleguide.pdf",
+    "category": "style",
+    "subcategory": "",
+    "chunks": 251,
+    "chars": 99238
+  },
+  {
+    "file": "python_pep257.pdf",
+    "category": "docstring",
+    "subcategory": "",
+    "chunks": 27,
+    "chars": 10854
+  },
+  {
+    "file": "python_pep484.pdf",
+    "category": "typing",
+    "subcategory": "",
+    "chunks": 196,
+    "chars": 81653
+  },
+  {
+    "file": "python_pep8.pdf",
+    "category": "style",
+    "subcategory": "",
+    "chunks": 108,
+    "chars": 46264
+  },
+  {
+    "file": "tool_complexipy.pdf",
+    "category": "tool_docs",
+    "subcategory": "",
+    "chunks": 26,
+    "chars": 10269
+  },
+  {
+    "file": "tool_detect_secrets.pdf",
+    "category": "tool_docs",
+    "subcategory": "",
+    "chunks": 58,
+    "chars": 21868
+  },
+  {
+    "file": "tool_interrogate.pdf",
+    "category": "tool_docs",
+    "subcategory": "",
+    "chunks": 46,
+    "chars": 21562
+  },
+  {
+    "file": "tool_mypy_error_codes.pdf",
+    "category": "tool_docs",
+    "subcategory": "",
+    "chunks": 10,
+    "chars": 4455
+  },
+  {
+    "file": "tool_mypy_getting_started.pdf",
+    "category": "tool_docs",
+    "subcategory": "",
+    "chunks": 31,
+    "chars": 12309
+  },
+  {
+    "file": "tool_pip_audit.pdf",
+    "category": "tool_docs",
+    "subcategory": "",
+    "chunks": 60,
+    "chars": 23238
+  },
+  {
+    "file": "tool_pylint_messages.pdf",
+    "category": "tool_docs",
+    "subcategory": "",
+    "chunks": 47,
+    "chars": 18460
+  },
+  {
+    "file": "tool_pylint_usage.pdf",
+    "category": "tool_docs",
+    "subcategory": "",
+    "chunks": 26,
+    "chars": 8813
+  },
+  {
+    "file": "tool_radon_api.pdf",
+    "category": "tool_docs",
+    "subcategory": "",
+    "chunks": 28,
+    "chars": 11502
+  },
+  {
+    "file": "tool_radon_cli.pdf",
+    "category": "tool_docs",
+    "subcategory": "",
+    "chunks": 37,
+    "chars": 15165
+  },
+  {
+    "file": "tool_radon_metrics.pdf",
+    "category": "tool_docs",
+    "subcategory": "",
+    "chunks": 18,
+    "chars": 6072
+  },
+  {
+    "file": "tool_ruff_bugbear_rules.pdf",
+    "category": "tool_docs",
+    "subcategory": "",
+    "chunks": 246,
+    "chars": 102456
+  },
+  {
+    "file": "tool_ruff_pep8_rules.pdf",
+    "category": "tool_docs",
+    "subcategory": "",
+    "chunks": 437,
+    "chars": 124884
+  },
+  {
+    "file": "tool_semgrep_cli.pdf",
+    "category": "tool_docs",
+    "subcategory": "",
+    "chunks": 46,
+    "chars": 21046
+  },
+  {
+    "file": "tool_semgrep_security_audit.pdf",
+    "category": "tool_docs",
+    "subcategory": "",
+    "chunks": 8,
+    "chars": 2586
+  },
+  {
+    "file": "tool_vulture.pdf",
+    "category": "tool_docs",
+    "subcategory": "",
+    "chunks": 27,
+    "chars": 9900
+  }
+]

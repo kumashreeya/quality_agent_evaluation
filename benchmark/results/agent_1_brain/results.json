@@ -1,0 +1,2578 @@
+{
+  "agent": "agent_1_brain",
+  "name": "A1 Brain",
+  "mode": "single_pass",
+  "rag": "none",
+  "started_at": "2026-05-02T00:57:56.533219",
+  "files": {
+    "bm_001.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected for general code quality and style compliance. M10 and M13 are critical due to the presence of `subprocess` calls with `shell=True` and hardcoded strings, which pose severe security risks (command injection, hardcoded secrets). M15 is relevant to detect bug-prone patterns like string concatenation for command building and mutable defaults (though none present here, the pattern of unsafe shell usage is a bug-prone pattern)."
+        }
+      ],
+      "report_length": 2912
+    },
+    "bm_002.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected for general code quality and style compliance. M10 and M13 are critical due to hardcoded secrets (passwords, API keys) and unsafe SQL string concatenation/f-string usage which leads to SQL injection vulnerabilities. M15 is relevant to detect the bug-prone pattern of mutable default arguments or unsafe string formatting in database queries."
+        }
+      ],
+      "report_length": 2963
+    },
+    "bm_003.py": {
+      "metrics_selected": [
+        "M15",
+        "M16",
+        "M2",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 5,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M2",
+            "M4",
+            "M5",
+            "M15"
+          ],
+          "reasoning": "The code features extremely deep nesting (over 10 levels) and complex conditional logic, making Cognitive Complexity (M2) and Cyclomatic Complexity (M4) critical for assessing testability and maintainability. Pylint Aggregate Score (M4) is necessary to catch style and refactoring issues in this dense block. Style Violations (M5) are relevant due to the likely lack of PEP 8 compliance in such a complex function. Bug-Prone Patterns (M15) are selected to detect potential logical errors in the nested comparisons and mutable default-like behaviors. Compilation Check (M16) is mandatory as the first step."
+        }
+      ],
+      "report_length": 2797
+    },
+    "bm_004.py": {
+      "metrics_selected": [
+        "M15",
+        "M16",
+        "M4",
+        "M5",
+        "M6",
+        "M8"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M6",
+            "M8",
+            "M15"
+          ],
+          "reasoning": "M16 ensures syntax validity. M4 provides an overall quality score. M5 checks PEP 8 style (e.g., variable naming). M6 identifies unused variables and functions (UNUSED_FLAG, UNUSED_LIMIT, collect, register). M8 detects type errors (passing strings to add, ints to greet). M15 catches bug-prone patterns like mutable default arguments in collect and register."
+        }
+      ],
+      "report_length": 3094
+    },
+    "bm_005.py": {
+      "metrics_selected": [
+        "M10",
+        "M11",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 7,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M11",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected for general code quality and style adherence. M10, M11, and M13 are critical due to the presence of `pickle.loads`, `eval`, and hardcoded secrets patterns which pose severe security risks. M15 is selected to detect the mutable default argument (`items=[]`) and the dangerous use of `eval`."
+        }
+      ],
+      "report_length": 3665
+    },
+    "bm_006.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected for general code quality and style compliance. M10 and M13 are critical due to the presence of hardcoded AWS keys, Stripe keys, and JWT secrets, as well as insecure usage of MD5/SHA1 for hashing and signing. M15 is relevant to detect the bug-prone pattern of using weak cryptographic hashes (MD5/SHA1) which are almost certainly wrong for security purposes."
+        }
+      ],
+      "report_length": 2905
+    },
+    "bm_007.py": {
+      "metrics_selected": [
+        "M15",
+        "M16",
+        "M2",
+        "M4",
+        "M5",
+        "M9"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M2",
+            "M9",
+            "M15"
+          ],
+          "reasoning": "M16 ensures syntax validity. M4 provides an overall quality score for this logic-heavy file. M5 checks PEP 8 compliance (e.g., variable naming, spacing). M2 is selected due to the deep nesting and multiple conditional branches in the validation logic. M9 is relevant as the public `validate` function lacks a docstring. M15 detects bug-prone patterns like the mutable default behavior in `data.get` logic or potential index errors in string slicing without length checks."
+        }
+      ],
+      "report_length": 3142
+    },
+    "bm_008.py": {
+      "metrics_selected": [
+        "M10",
+        "M11",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 7,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M11",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 assess general code quality and PEP 8 style. M10, M11, and M13 are critical due to the use of `os.system`, `subprocess` with `shell=True`, and hardcoded command strings, which pose significant security risks (command injection). M15 is selected to detect the mutable default argument pattern in `process(items=[])`."
+        }
+      ],
+      "report_length": 2651
+    },
+    "bm_009.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected for general code quality and style compliance. M10 and M13 are critical due to the presence of hardcoded secrets (MIGRATION_KEY) and severe SQL injection vulnerabilities (f-strings with user input) in the database functions. M15 is relevant to detect the bare `except:` clause in `safe_get` and mutable default argument risks."
+        }
+      ],
+      "report_length": 3044
+    },
+    "bm_010.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M13",
+            "M10",
+            "M4",
+            "M5",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M13 is critical due to hardcoded Slack tokens and API keys in the source. M10 is relevant because `verify=False` in the requests library indicates a potential security vulnerability (skipping SSL verification). M4, M5, and M15 are selected for general code quality, style compliance (PEP 8), and bug-prone patterns (e.g., mutable default arguments or type mismatches like passing a string where an int is expected in `format_msg`)."
+        }
+      ],
+      "report_length": 3374
+    },
+    "bm_011.py": {
+      "metrics_selected": [
+        "M15",
+        "M16",
+        "M4",
+        "M5",
+        "M6",
+        "M9"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M6",
+            "M9",
+            "M15"
+          ],
+          "reasoning": "M16 is required for all files. M4 and M5 are selected to catch general style and quality issues, including the PEP 8 violation of assigning `None` to a variable (`current = None`) instead of using `None` directly. M6 is relevant due to the presence of unused constants (`OLD_FORMAT`, `UNUSED_LIMIT`) and the unused helper functions (`_old_transform`, `_format_v1`). M9 is selected because the public `transform` function lacks a docstring. M15 is chosen to detect the bug-prone pattern of using `None` as a sentinel value for a dictionary, which breaks iteration and requires explicit checks (`if current is not None`)."
+        }
+      ],
+      "report_length": 3421
+    },
+    "bm_012.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected for general code quality and style adherence. M10 and M13 are critical due to the presence of hardcoded secrets (API_TOKEN), unsafe deserialization (pickle), and dangerous shell execution (subprocess with shell=True). M15 is relevant to detect the mutable default argument in `batch_process`."
+        }
+      ],
+      "report_length": 3681
+    },
+    "bm_013.py": {
+      "metrics_selected": [
+        "M15",
+        "M16",
+        "M4",
+        "M5",
+        "M6",
+        "M8"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M6",
+            "M8",
+            "M15"
+          ],
+          "reasoning": "M16 ensures syntax validity. M4 provides an overall quality score. M5 checks PEP 8 style (e.g., type hint formatting). M6 identifies unused variables and functions. M8 detects type errors in function calls and hints. M15 catches bug-prone patterns like passing wrong types to functions."
+        }
+      ],
+      "report_length": 2969
+    },
+    "bm_014.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected due to PEP 8 violations (missing spaces, lowercase function names) and general style/quality issues. M10 and M13 are critical because the code contains hardcoded secrets (passwords in SQL) and unsafe database queries (SQL injection via f-strings). M15 is relevant due to the use of mutable default-like patterns and potential bug-prone logic in the loop."
+        }
+      ],
+      "report_length": 3080
+    },
+    "bm_015.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected for general code quality and style compliance. M10 and M13 are critical due to the presence of hardcoded secrets (SALT) and insecure cryptographic practices (MD5 usage, hardcoded keys in function logic). M15 is relevant to detect the mutable default argument pattern in the `collect` function."
+        }
+      ],
+      "report_length": 2766
+    },
+    "bm_016.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected due to high nesting depth, lack of docstrings, and potential style issues. M10 and M13 are critical because the code contains hardcoded secrets and uses string formatting for SQL queries, creating severe SQL injection and secret exposure risks. M15 is relevant to detect the specific bug-prone pattern of mutable default arguments or unsafe string interpolation in SQL."
+        }
+      ],
+      "report_length": 3376
+    },
+    "bm_017.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M16",
+        "M4",
+        "M5",
+        "M6",
+        "M9"
+      ],
+      "total_metrics": 7,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M6",
+            "M9",
+            "M10",
+            "M13"
+          ],
+          "reasoning": "M16 ensures syntax validity. M4 provides an overall quality score. M5 checks PEP 8 style (e.g., variable naming, docstrings). M6 identifies unused imports (os, sys, csv, re, math, collections, datetime) and functions (_old_parser, _unused_validator, _experimental, _migrate, _DeprecatedProcessor). M9 checks for missing docstrings on public functions. M10 and M13 are relevant due to the presence of hardcoded secrets (OLD_KEY) and potential security risks associated with hardcoded credentials and legacy API endpoints."
+        }
+      ],
+      "report_length": 3555
+    },
+    "bm_018.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected for general code quality and style compliance. M10 and M13 are critical due to hardcoded secrets (API keys/tokens often implied in such configs) and dangerous security patterns like `verify=False` in requests and disabled SSL hostname checking. M15 is relevant to detect the mutable default argument (`result={}`) bug-prone pattern."
+        }
+      ],
+      "report_length": 3722
+    },
+    "bm_019.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected for general code quality and style compliance. M10 and M13 are critical due to hardcoded secrets (SECRET, ADMIN_PASS) and unsafe SQL string formatting (SQL injection risk). M15 is relevant because of the use of `eval()` which is a known bug-prone and dangerous pattern."
+        }
+      ],
+      "report_length": 2648
+    },
+    "bm_020.py": {
+      "metrics_selected": [
+        "M15",
+        "M16",
+        "M4",
+        "M5",
+        "M6",
+        "M9"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M6",
+            "M9",
+            "M15"
+          ],
+          "reasoning": "M16 ensures syntax validity. M4 provides an overall quality score for this functional code. M5 checks PEP 8 style (e.g., variable naming, spacing). M6 identifies dead code like `UNUSED_TIMEOUT`, `_old_router`, and `_debug`. M9 checks for missing docstrings on public functions. M15 detects bug-prone patterns, specifically the mutable default argument in `collect`."
+        }
+      ],
+      "report_length": 3506
+    },
+    "bm_021.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected for general code quality and style compliance. M10 and M13 are critical due to the use of `subprocess` with shell injection vulnerabilities (e.g., `f\"ls -la {path}\"`) and hardcoded paths, which are common security risks. M15 is relevant because the code exhibits bug-prone patterns like mutable defaults (implied by `open(f)` without context managers) and unsafe shell command construction."
+        }
+      ],
+      "report_length": 3254
+    },
+    "bm_022.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for all files. M4 and M5 are selected for general code quality and style checking. M10 and M13 are critical due to hardcoded secrets (SMTP password, API key) and unsafe SQL construction (f-strings with user input) detected in the code. M15 is relevant to catch the mutable default argument pattern (though none present here, it's often paired with security checks) and specifically to flag the unsafe string concatenation in `log_event` which is a bug-prone pattern leading to SQL injection."
+        }
+      ],
+      "report_length": 2733
+    },
+    "bm_023.py": {
+      "metrics_selected": [
+        "M10",
+        "M15",
+        "M16",
+        "M2",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M2",
+            "M4",
+            "M5",
+            "M10",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M2 is selected due to the function's deep nesting and multiple conditional branches which increase cognitive load. M4 provides an overall quality assessment. M5 checks for PEP 8 style issues (e.g., variable naming, spacing). M10 is relevant because the code handles financial calculations and uses `get` on potentially untrusted inputs, requiring security checks for injection or unsafe operations. M15 is chosen to detect bug-prone patterns like mutable default arguments or unsafe logic in the complex conditional blocks."
+        }
+      ],
+      "report_length": 2932
+    },
+    "bm_024.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected for general code quality and style adherence. M10 and M13 are critical due to the presence of hardcoded secrets (ROOT_PASS, JWT_KEY), unsafe pickle usage, and dangerous shell command execution patterns. M15 is relevant to detect specific bug-prone patterns like mutable default arguments in `batch`."
+        }
+      ],
+      "report_length": 2903
+    },
+    "bm_025.py": {
+      "metrics_selected": [
+        "M16",
+        "M4",
+        "M5",
+        "M6",
+        "M8",
+        "M9"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M6",
+            "M8",
+            "M9"
+          ],
+          "reasoning": "M16 ensures syntax validity. M4 provides an overall quality assessment. M5 checks PEP 8 style (e.g., variable naming, spacing). M6 identifies unused variables and functions defined in the code. M8 checks type hint correctness, specifically the type errors in the variable assignments at the bottom. M9 checks for missing docstrings on public functions."
+        }
+      ],
+      "report_length": 3259
+    },
+    "bm_026.py": {
+      "metrics_selected": [
+        "M10",
+        "M11",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 7,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M11",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected for general code quality and style adherence. M10, M11, and M13 are critical due to the use of `os.system`, `subprocess` with `shell=True`, and hardcoded paths, which pose significant security risks (command injection, secrets). M15 is relevant because the code exhibits bug-prone patterns like bare `except` clauses and mutable default arguments (`items=[]`)."
+        }
+      ],
+      "report_length": 4441
+    },
+    "bm_027.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected for general code quality and style adherence. M10 and M13 are critical due to the use of f-strings for SQL queries with unsanitized user input (SQL injection risk) and the presence of a hardcoded file path constant. M15 is relevant because the code uses mutable defaults in dictionary access patterns (though not direct defaults, the logic relies on `.get()` which can hide bugs) and specifically exhibits the \"bare except\" or unsafe exception handling pattern implicitly through the lack of error handling around `c.execute`, which is a bug-prone pattern in database operations."
+        }
+      ],
+      "report_length": 3306
+    },
+    "bm_028.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected for general code quality and style compliance. M10 and M13 are critical due to the presence of hardcoded secrets (GitHub token, encryption keys) and insecure cryptographic usage (MD5) in the code. M15 is relevant to detect the mutable default argument pattern in the `accumulate` function."
+        }
+      ],
+      "report_length": 3474
+    },
+    "bm_029.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected for general code quality and style compliance. M10 and M13 are critical due to the use of `pickle`, `eval`, and `exec`, which pose significant security risks (arbitrary code execution, deserialization attacks). M15 is relevant to detect bug-prone patterns like the mutable default argument in `_old_loader` and the usage of `eval`/`exec` which are often considered dangerous patterns."
+        }
+      ],
+      "report_length": 3438
+    },
+    "bm_030.py": {
+      "metrics_selected": [
+        "M15",
+        "M16",
+        "M2",
+        "M4",
+        "M5",
+        "M6",
+        "M9"
+      ],
+      "total_metrics": 7,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M2",
+            "M6",
+            "M9",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 provides an overall quality score. M5 checks PEP 8 style (e.g., variable naming, spacing). M2 is selected due to the deeply nested `if` statements in `build_response` which increase cognitive load. M6 identifies the unused variables (`UNUSED_A`, `UNUSED_B`) and unused functions (`_old_handler`, `_debug_resp`). M9 checks for missing docstrings on public functions. M15 detects bug-prone patterns like mutable defaults or bare excepts (though none are present here, it's a standard check for this code structure)."
+        }
+      ],
+      "report_length": 2835
+    },
+    "bm_031.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected for general code quality and style compliance. M10 and M13 are critical due to the presence of hardcoded secrets (ADMIN_TOKEN), unsafe command execution (os.system), and SQL injection vulnerabilities (f-strings in queries). M15 is relevant to detect the specific bug-prone pattern of mutable default arguments in `batch_update`."
+        }
+      ],
+      "report_length": 3743
+    },
+    "bm_032.py": {
+      "metrics_selected": [
+        "M10",
+        "M15",
+        "M16",
+        "M4",
+        "M5",
+        "M6",
+        "M9"
+      ],
+      "total_metrics": 7,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M6",
+            "M9",
+            "M10",
+            "M15"
+          ],
+          "reasoning": "M16 ensures syntax validity. M4 provides an overall quality score. M5 checks PEP 8 style (e.g., variable naming, spacing). M6 identifies dead code like `_unused` and `UNUSED_MODE`. M9 checks for missing docstrings on public functions. M10 detects security risks like the use of `eval` in `_old_parse`. M15 catches bug-prone patterns like the mutable default argument in `merge` and bare `except` clauses in `safe_int`/`safe_float`."
+        }
+      ],
+      "report_length": 3312
+    },
+    "bm_033.py": {
+      "metrics_selected": [
+        "M10",
+        "M15",
+        "M16",
+        "M4",
+        "M5",
+        "M6",
+        "M9"
+      ],
+      "total_metrics": 7,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M15",
+            "M6",
+            "M9"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4, M5, and M15 are selected due to severe PEP 8 violations (indentation, variable naming), high cognitive complexity from deep nesting, and bug-prone patterns like mutable default-like behavior and SQL injection via string formatting. M10 is critical because the code constructs SQL queries using f-strings with unsanitized user input. M6 is relevant due to the unused variable `UNUSED_CONN` and function `_old_process`. M9 is selected because the public function `format_output` lacks a docstring."
+        }
+      ],
+      "report_length": 3218
+    },
+    "bm_034.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5",
+        "M6"
+      ],
+      "total_metrics": 7,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M6",
+            "M10",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected for general code quality and style adherence. M6 is relevant due to the presence of unused functions (`_old`, `_unused`) and imports. M10 and M13 are critical because the code contains dangerous patterns like `os.system`, `subprocess` with `shell=True`, `pickle.loads` (security risk), and hardcoded secrets in the `batch` function's default mutable argument. M15 is selected to detect the bug-prone pattern of a mutable default argument (`items=[]`)."
+        }
+      ],
+      "report_length": 4504
+    },
+    "bm_035.py": {
+      "metrics_selected": [
+        "M16",
+        "M4",
+        "M5",
+        "M7",
+        "M9"
+      ],
+      "total_metrics": 5,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M7",
+            "M9"
+          ],
+          "reasoning": "M16 ensures syntax validity. M4 provides an overall quality score for the repetitive logic. M5 checks for style violations (e.g., lack of docstrings, naming conventions). M7 is critical as the code contains four identical functions (process_q1 to process_q4) representing severe duplication. M9 is relevant because none of the public functions have docstrings."
+        }
+      ],
+      "report_length": 2826
+    },
+    "bm_036.py": {
+      "metrics_selected": [
+        "M10",
+        "M15",
+        "M16",
+        "M4",
+        "M5",
+        "M7"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M7",
+            "M10",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected for general code quality and style compliance. M7 is critical due to the explicit comment about duplicated SQL patterns and the identical logic in multiple functions. M10 is necessary because the `search_user` function constructs SQL queries using string concatenation, which is a high-risk SQL injection vulnerability. M15 is relevant to detect the specific bug-prone pattern of string concatenation in SQL queries."
+        }
+      ],
+      "report_length": 2982
+    },
+    "bm_037.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5",
+        "M9"
+      ],
+      "total_metrics": 7,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M9",
+            "M10",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected due to the deeply nested logic in `resolve` and general style/documentation needs. M9 is needed because `resolve`, `sign_config`, and `merge` lack docstrings. M10 and M13 are critical because the code contains a hardcoded secret (`CONFIG_SECRET`) and uses an insecure hashing algorithm (`hashlib.md5`). M15 is relevant due to the mutable default argument (`result={}`) in the `merge` function."
+        }
+      ],
+      "report_length": 3839
+    },
+    "bm_038.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "The code uses `subprocess` with `shell=True` and `os.system` with string formatting, creating high risks for command injection (M10, M15). It uses `pickle` to load data from user-controlled paths, a known security vulnerability (M10). Hardcoded file paths and potential secrets in paths are present (M13). Standard style and quality checks are needed (M4, M5). Compilation check is mandatory (M16)."
+        }
+      ],
+      "report_length": 3035
+    },
+    "bm_039.py": {
+      "metrics_selected": [
+        "M10",
+        "M15",
+        "M16",
+        "M4",
+        "M5",
+        "M6",
+        "M9"
+      ],
+      "total_metrics": 7,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M6",
+            "M9",
+            "M10",
+            "M15"
+          ],
+          "reasoning": "M16 ensures syntax validity. M4 provides an overall quality score. M5 checks PEP 8 style (e.g., type hint syntax). M6 identifies dead code like `_unused` and unused variables. M9 checks for missing docstrings on public functions. M10 detects security risks like the `eval` call in `_old_parse`. M15 catches bug-prone patterns like bare `except` clauses and mutable default-like behaviors."
+        }
+      ],
+      "report_length": 4017
+    },
+    "bm_040.py": {
+      "metrics_selected": [
+        "M10",
+        "M11",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 7,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M10",
+            "M11",
+            "M13",
+            "M15",
+            "M4",
+            "M5"
+          ],
+          "reasoning": "The code performs a compilation check (M16). It contains severe security vulnerabilities including SQL injection via string formatting (M10, M11), hardcoded secrets (M13), and unsafe command execution (M10). It also exhibits bug-prone patterns like mutable default handling and unsafe string interpolation (M15). Finally, general quality metrics like Pylint score (M4), PEP 8 style (M5), and complexity (M4) are relevant for this dense logic block."
+        }
+      ],
+      "report_length": 4250
+    },
+    "bm_041.py": {
+      "metrics_selected": [
+        "M15",
+        "M16",
+        "M4",
+        "M5",
+        "M6",
+        "M9"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M6",
+            "M9",
+            "M15"
+          ],
+          "reasoning": "M16 ensures syntax validity. M4 provides an overall quality score for this validation logic. M5 checks PEP 8 style (e.g., variable naming, spacing). M6 identifies the unused `UNUSED_FLAG` and unused `x` variable. M9 detects the lack of docstrings for public functions. M15 catches the bug-prone pattern of mutable default-like behavior (though not present here, it's relevant for general validation logic) and specifically the lack of type hints on function arguments which is a common bug-prone pattern in Python."
+        }
+      ],
+      "report_length": 3314
+    },
+    "bm_042.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected for general code quality and style compliance. M10 and M13 are critical due to hardcoded secrets (\"old_salt\"), insecure hashing algorithms (MD5), and SQL injection vulnerabilities in the `auth` function. M15 is relevant because of the mutable default argument (`store={}`) in the `cache` function, which is a known bug-prone pattern."
+        }
+      ],
+      "report_length": 2722
+    },
+    "bm_043.py": {
+      "metrics_selected": [
+        "M15",
+        "M16",
+        "M2",
+        "M4",
+        "M5",
+        "M6",
+        "M9"
+      ],
+      "total_metrics": 7,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M6",
+            "M2",
+            "M9",
+            "M15"
+          ],
+          "reasoning": "M16 ensures syntax validity. M4 provides an overall quality score. M5 checks PEP 8 style (e.g., variable naming, spacing). M6 identifies unused variables (UNUSED_X, UNUSED_Y) and functions (_old_builder, _unused). M2 is selected due to the deeply nested conditional logic in `build_report`. M9 checks for missing docstrings on public functions. M15 detects bug-prone patterns like mutable defaults or bare excepts (though none are present here, it's a standard check for this code structure)."
+        }
+      ],
+      "report_length": 3142
+    },
+    "bm_044.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected for general code quality and style adherence. M10 and M13 are critical due to the presence of hardcoded secrets (\"master_key...\"), unsafe subprocess usage (shell=True), and insecure SQL queries (string formatting instead of parameterization). M15 is relevant to detect the mutable default argument in `batch` and the use of `exec`."
+        }
+      ],
+      "report_length": 3233
+    },
+    "bm_045.py": {
+      "metrics_selected": [
+        "M15",
+        "M16",
+        "M4",
+        "M5",
+        "M6",
+        "M9"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M6",
+            "M9",
+            "M15"
+          ],
+          "reasoning": "M16 ensures syntax validity. M4 provides an overall quality score. M5 checks PEP 8 style (e.g., type hint usage, variable naming). M6 identifies unused variables (UNUSED_PI, UNUSED_E) and functions (_unused_vol). M9 detects missing docstrings for public functions. M15 flags the mutable default argument in `accumulate` and type mismatches in function calls (passing strings where floats are expected)."
+        }
+      ],
+      "report_length": 2348
+    },
+    "bm_046.py": {
+      "metrics_selected": [
+        "M10",
+        "M11",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 7,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M11",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4, M5, and M15 are selected due to high cyclomatic complexity, nested logic, and PEP 8 style issues (e.g., mutable default-like behavior in logic, spacing). M10, M11, and M13 are critical because the code contains SQL injection vulnerabilities via string formatting/f-string concatenation with user input and hardcoded database paths that could expose secrets."
+        }
+      ],
+      "report_length": 3023
+    },
+    "bm_047.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M13",
+            "M4",
+            "M5",
+            "M10",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M13 is critical due to hardcoded API keys and database credentials in the source. M4 and M5 assess general code quality and style. M10 is relevant because the code uses `requests` for external API calls, which Bandit can audit for potential security issues. M15 is selected to detect the specific bug-prone pattern of a mutable default argument (`items=[]`) in the `collect` function."
+        }
+      ],
+      "report_length": 3797
+    },
+    "bm_048.py": {
+      "metrics_selected": [
+        "M15",
+        "M16",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M9"
+      ],
+      "total_metrics": 7,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M6",
+            "M7",
+            "M9",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4, M5, and M15 are selected because the code contains deep nesting, potential style issues, and a mutable default argument pattern in `_old_processor`. M6 is relevant due to the unused variable `UNUSED_A` and the unused `_old_processor` function. M7 is selected because `_old_processor` appears to be a duplicate or legacy version of the logic in `process_events`. M9 is selected as the code lacks docstrings for public functions."
+        }
+      ],
+      "report_length": 2962
+    },
+    "bm_049.py": {
+      "metrics_selected": [
+        "M10",
+        "M15",
+        "M16",
+        "M4",
+        "M5",
+        "M6"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M6",
+            "M10",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected for general code quality and style compliance. M6 is relevant due to unused imports (`os`), variables (`UNUSED_PATH`), and functions (`_unused`, `transform`, `convert`). M10 is critical because the code uses `pickle`, `eval`, and `exec`, which are high-risk security vulnerabilities. M15 is selected to detect bug-prone patterns like the bare `except` clause in `safe_json`."
+        }
+      ],
+      "report_length": 4116
+    },
+    "bm_050.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M16",
+        "M4",
+        "M5",
+        "M6",
+        "M7"
+      ],
+      "total_metrics": 7,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M6",
+            "M7",
+            "M10",
+            "M13"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected for general code quality and PEP 8 style (e.g., variable naming, spacing). M6 detects the unused `hashlib` import. M7 identifies the significant code duplication between the four `count_orders_*` functions. M10 and M13 are critical due to the hardcoded `DB_SECRET` and the use of MD5 for signing, which are security vulnerabilities."
+        }
+      ],
+      "report_length": 3358
+    },
+    "bm_051.py": {
+      "metrics_selected": [
+        "M15",
+        "M16",
+        "M4",
+        "M5",
+        "M6",
+        "M9"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M6",
+            "M9",
+            "M15"
+          ],
+          "reasoning": "M16 ensures syntax validity. M4 provides an overall quality score. M5 checks PEP 8 style (e.g., variable naming, spacing). M6 identifies dead code like `_old_walker` and `collect` which appear unused. M9 checks for missing docstrings on public functions. M15 detects bug-prone patterns like the mutable default argument `items=[]` in `collect`."
+        }
+      ],
+      "report_length": 3349
+    },
+    "bm_052.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected for general code quality and style compliance. M10 and M13 are critical due to hardcoded secrets (DEPLOY_KEY) and unsafe shell command execution (os.system with f-strings) which pose security risks. M15 is relevant to detect the bug-prone pattern of using f-strings for SQL queries (SQL injection) and mutable defaults (though none present, the pattern check is useful)."
+        }
+      ],
+      "report_length": 2679
+    },
+    "bm_053.py": {
+      "metrics_selected": [
+        "M15",
+        "M16",
+        "M4",
+        "M5",
+        "M6"
+      ],
+      "total_metrics": 5,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M6",
+            "M15"
+          ],
+          "reasoning": "M16 ensures syntax validity. M4 provides an overall quality score. M5 checks PEP 8 style (e.g., missing spaces in imports, lowercase function names). M6 identifies dead code (unused variables like UNUSED_X, unused functions like _old/_unused). M15 detects bug-prone patterns, specifically the mutable default arguments in `collect` and `update`, and the bare `except` clause in `parse` and `safe_div`."
+        }
+      ],
+      "report_length": 3262
+    },
+    "bm_054.py": {
+      "metrics_selected": [
+        "M10",
+        "M16",
+        "M2",
+        "M4",
+        "M5",
+        "M9"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M2",
+            "M9"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected due to significant PEP 8 style violations (e.g., `item is not None`, `if item.get(\"id\"):`) and general code quality issues. M10 is critical because the code uses `pickle` for deserialization, which is a known security vulnerability. M2 is chosen because the `process_batch` function has deep nesting and complex logic flow. M9 is selected as the code lacks docstrings for public functions."
+        }
+      ],
+      "report_length": 3241
+    },
+    "bm_055.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected for general code quality and style compliance. M10 and M13 are critical because the code contains hardcoded secrets (API keys, tokens) and uses insecure cryptographic functions (MD5, SHA1) which are common security vulnerabilities. M15 is relevant due to the use of a mutable default argument (`tokens=[]`) in `collect_tokens`, a known bug-prone pattern."
+        }
+      ],
+      "report_length": 2994
+    },
+    "bm_056.py": {
+      "metrics_selected": [
+        "M16",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M9"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M6",
+            "M7",
+            "M9"
+          ],
+          "reasoning": "M16 ensures syntax validity. M4 provides an overall quality assessment. M5 checks for PEP 8 style issues (e.g., variable naming, spacing). M6 identifies the unused variable `UNUSED_VER`, the unused function `_unused`, and the unused `_old_export`. M7 detects the significant code duplication between `export_csv`, `export_tsv`, and `export_pipe`. M9 checks for missing docstrings on public functions."
+        }
+      ],
+      "report_length": 2954
+    },
+    "bm_057.py": {
+      "metrics_selected": [
+        "M10",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 5,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected for general code quality and style compliance. M10 is critical because the code uses `subprocess` with `shell=True` and string formatting, creating high risks for command injection. M15 is relevant due to the presence of mutable default arguments (none here) but specifically to detect the \"bare except\" pattern or other bug-prone patterns like the unused variable `UNUSED_INTERVAL` and the lack of error handling in subprocess calls which are common bug-prone patterns."
+        }
+      ],
+      "report_length": 3115
+    },
+    "bm_058.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for all files. M4 and M5 are selected for general style and quality assessment. M10 and M13 are critical due to the presence of hardcoded secrets (INTERNAL_KEY) and unsafe SQL string formatting (f-strings with user input) which constitute security vulnerabilities. M15 is relevant because the `cache` function uses a mutable default argument (`store={}`), a common bug-prone pattern."
+        }
+      ],
+      "report_length": 3136
+    },
+    "bm_059.py": {
+      "metrics_selected": [
+        "M10",
+        "M15",
+        "M16",
+        "M4",
+        "M5",
+        "M6",
+        "M9"
+      ],
+      "total_metrics": 7,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M6",
+            "M9",
+            "M10",
+            "M15"
+          ],
+          "reasoning": "M16 ensures syntax validity. M4 provides an overall quality score. M5 checks PEP 8 style (e.g., variable naming, spacing). M6 identifies unused variables and functions defined in the code. M9 checks for missing docstrings on public functions. M10 detects security issues like the use of `eval` and unsafe file operations. M15 catches bug-prone patterns like bare `except` clauses and mutable default arguments (though none are explicit here, the pattern of `except:` is present)."
+        }
+      ],
+      "report_length": 3880
+    },
+    "bm_060.py": {
+      "metrics_selected": [
+        "M10",
+        "M11",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 7,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M11",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "The code contains hardcoded secrets (M13), uses unsafe SQL string formatting (M10, M11), relies on `os.system` and `pickle` (M10, M11), and has potential bug-prone patterns like mutable defaults or unsafe operations (M15). General quality checks for syntax (M16), style (M5), and overall quality (M4) are also relevant."
+        }
+      ],
+      "report_length": 3859
+    },
+    "bm_061.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected for general code quality and style compliance. M10 and M13 are critical due to the presence of hardcoded secrets (CACHE_SECRET) and the use of insecure `pickle` for deserialization, which poses a security risk. M15 is relevant because of the bare `except:` clause in `safe_get`, which is a bug-prone pattern."
+        }
+      ],
+      "report_length": 3982
+    },
+    "bm_062.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5",
+        "M6"
+      ],
+      "total_metrics": 7,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M13",
+            "M15",
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M13",
+            "M6"
+          ],
+          "reasoning": "M16 ensures valid syntax. M4 and M5 assess overall quality and PEP 8 compliance. M10 and M13 are essential due to the presence of `shell=True`, `os.system`, and hardcoded secrets (URLs, emails). M6 is selected because the code explicitly contains unused functions (`_old_check`, `_unused_alert`, `_deprecated`) and variables (`UNUSED_THRESHOLD`, `result`)."
+        }
+      ],
+      "report_length": 3512
+    },
+    "bm_063.py": {
+      "metrics_selected": [
+        "M16",
+        "M4",
+        "M5",
+        "M8",
+        "M9"
+      ],
+      "total_metrics": 5,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M8",
+            "M9"
+          ],
+          "reasoning": "M16 ensures syntax validity. M4 provides an overall quality score for this utility module. M5 checks for PEP 8 style issues (e.g., missing docstrings, spacing). M8 validates the correctness of the provided type hints against the function logic. M9 assesses the lack of docstrings for public functions and the module itself."
+        }
+      ],
+      "report_length": 2550
+    },
+    "bm_064.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5",
+        "M6"
+      ],
+      "total_metrics": 7,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M6",
+            "M10",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected for general code quality and PEP 8 style (notably the mutable default arguments in `enqueue` and `dequeue`). M6 is critical to detect the unused functions `_old_queue_impl` and `_unused_processor` and the unused variables `UNUSED_MAX_SIZE` and `UNUSED_TIMEOUT`. M10 and M13 are essential due to the use of `pickle` for deserializing untrusted data, which is a known security risk, and the presence of hardcoded constants that might be secrets. M15 is relevant to flag the mutable default argument pattern and the bare `except` clause in `process_queue`."
+        }
+      ],
+      "report_length": 3980
+    },
+    "bm_065.py": {
+      "metrics_selected": [
+        "M16",
+        "M2",
+        "M4",
+        "M5",
+        "M6",
+        "M9"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M6",
+            "M2",
+            "M9"
+          ],
+          "reasoning": "M16 ensures syntax validity. M4 provides an overall quality score for this logic-heavy file. M5 checks PEP 8 compliance. M6 is critical due to the explicit `_unused` function and `_old_builder` which are likely dead code. M2 is selected because the `build` function has significant nesting and conditional logic that impacts human readability. M9 is relevant as the public `build` function lacks a docstring."
+        }
+      ],
+      "report_length": 2452
+    },
+    "bm_066.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for all files. M4 and M5 are selected for general code quality and style checking. M10 and M13 are critical due to hardcoded secrets (API keys, session secrets) and unsafe SQL construction (f-strings with user input) detected in the code. M15 is relevant to catch bug-prone patterns like the mutable default argument risk (though not present here, the logic is prone to errors) and specifically the SQL injection vulnerability which is a pattern of code that is valid syntax but functionally wrong/dangerous."
+        }
+      ],
+      "report_length": 3352
+    },
+    "bm_067.py": {
+      "metrics_selected": [
+        "M10",
+        "M11",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M11",
+            "M15"
+          ],
+          "reasoning": "The code uses `subprocess` with `shell=True` and f-strings, creating high risks for shell injection (M10, M11). It contains syntax errors (missing quotes around f-string arguments) requiring a compilation check (M16). The code exhibits poor style (M5), potential bugs like mutable default patterns or unsafe operations (M15), and requires a general quality assessment (M4)."
+        }
+      ],
+      "report_length": 2756
+    },
+    "bm_068.py": {
+      "metrics_selected": [
+        "M10",
+        "M15",
+        "M16",
+        "M4",
+        "M5",
+        "M6"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M6",
+            "M10",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected for general code quality and style compliance. M6 is critical due to the presence of explicitly named unused functions and variables (e.g., `_unused_scheduler`, `UNUSED_TASKS`). M10 is essential because the code uses `os.system`, `exec`, and `eval` with untrusted input, which are high-risk security vulnerabilities. M15 is relevant due to the use of a bare `except` clause and mutable default arguments (`config={}`)."
+        }
+      ],
+      "report_length": 3970
+    },
+    "bm_069.py": {
+      "metrics_selected": [
+        "M15",
+        "M16",
+        "M4",
+        "M5",
+        "M6",
+        "M9"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M6",
+            "M9",
+            "M15"
+          ],
+          "reasoning": "The code is a Python module with syntax errors (M16), style issues like mutable default arguments (M15), and missing docstrings (M9). It contains unused variables and functions (M6) and general quality/style violations (M4, M5). Security metrics (M10-M13) are less relevant as it lacks network calls or secrets, and M14 is excluded as no requirements.txt is present."
+        }
+      ],
+      "report_length": 4025
+    },
+    "bm_070.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "The code contains hardcoded secrets (API keys, secrets) requiring M13; it uses unsafe SQL string formatting and shell commands requiring M10 and M15; it lacks type hints and docstrings suggesting M4 and M5 for general quality/style; M16 is mandatory for syntax validation."
+        }
+      ],
+      "report_length": 3644
+    },
+    "bm_071.py": {
+      "metrics_selected": [
+        "M15",
+        "M16",
+        "M2",
+        "M4",
+        "M5",
+        "M9"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M2",
+            "M9",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4, M5, and M2 are selected due to the file's explicit comment about complexity and type issues, deep nesting in the filter/transform logic, and general style/quality concerns. M9 is chosen because the public `etl` function lacks a docstring. M15 is relevant due to the presence of mutable default arguments (`filters`, `transforms`, `aggregations`) and potential type mismatches (e.g., `result: int` assigned a string)."
+        }
+      ],
+      "report_length": 2838
+    },
+    "bm_072.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for all files. M4 and M5 are selected for general code quality and style. M10 and M13 are critical due to the hardcoded `AUTH_SECRET` and the use of `hashlib.md5` for signing data, which are security vulnerabilities. M15 is relevant because the code uses mutable defaults (`[]`) and has complex logic that could be bug-prone."
+        }
+      ],
+      "report_length": 3732
+    },
+    "bm_073.py": {
+      "metrics_selected": [
+        "M15",
+        "M16",
+        "M2",
+        "M4",
+        "M5",
+        "M9"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M2",
+            "M9",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected for general code quality and PEP 8 style compliance (e.g., variable naming, spacing). M2 is chosen due to the deeply nested logic in the `search` function which impacts readability. M9 is relevant because the public functions lack docstrings. M15 is selected to detect bug-prone patterns, specifically the mutable default argument `filters` in the function signature and the unused mutable default `[]` in the global scope assignment."
+        }
+      ],
+      "report_length": 0
+    },
+    "bm_074.py": {
+      "metrics_selected": [
+        "M10",
+        "M11",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 7,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M11",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for all files. M4, M5, and M15 are selected due to PEP 8 style violations (e.g., `except:`), hardcoded secrets, and the presence of bug-prone patterns like bare excepts. M10 and M11 are critical because the code contains hardcoded SMTP credentials and uses insecure hashing (MD5) for signing, which are security vulnerabilities. M13 is selected to specifically detect the hardcoded secrets found in the global variables."
+        }
+      ],
+      "report_length": 3271
+    },
+    "bm_075.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected due to obvious style violations (e.g., `with open` without context managers in `to_text` and `read_all`, missing type hints in some functions) and general quality issues. M10 and M13 are critical because the code uses `open()` without context managers (resource leaks) and contains hardcoded file paths (`/tmp/out.json`, `/tmp/out.csv`). M15 is relevant due to the presence of a bare `except:` clause in the `merge` function."
+        }
+      ],
+      "report_length": 3741
+    },
+    "bm_076.py": {
+      "metrics_selected": [
+        "M16",
+        "M2",
+        "M4",
+        "M5",
+        "M6",
+        "M9"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M6",
+            "M2",
+            "M9"
+          ],
+          "reasoning": "The code is a Python module with a main aggregation function and several unused/deprecated functions. M16 ensures syntax validity. M4 and M5 check for general quality and PEP 8 style compliance. M6 is critical here to identify the unused imports, variables, and functions (e.g., `_old_aggregate`, `_unused_metric`). M2 is selected because the `aggregate` function has significant nesting depth and conditional logic, increasing cognitive load. M9 is relevant as the public `aggregate` function lacks a docstring."
+        }
+      ],
+      "report_length": 2907
+    },
+    "bm_077.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for all files. M4 and M5 are selected for general style and quality assessment. M10 and M13 are critical due to hardcoded secrets (passwords, API keys) and insecure hashing (MD5) found in the code. M15 is selected to detect the mutable default argument pattern in the `merge` function."
+        }
+      ],
+      "report_length": 3700
+    },
+    "bm_078.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M16",
+        "M4",
+        "M5",
+        "M6",
+        "M7"
+      ],
+      "total_metrics": 7,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M6",
+            "M7",
+            "M10",
+            "M13"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 assess general code quality and PEP 8 style. M6 is relevant due to unused imports (os, sys) and functions (_old_sync, _migrate_db, _debug_dump). M7 detects the duplicated database connection logic across functions. M10 and M13 are critical because the code uses f-strings and concatenation for SQL queries (SQL injection risk) and contains hardcoded secrets (OLD_WAREHOUSE URL)."
+        }
+      ],
+      "report_length": 3638
+    },
+    "bm_079.py": {
+      "metrics_selected": [
+        "M10",
+        "M11",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 7,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M11",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "The code contains critical security vulnerabilities including the use of `os.system`, `exec`, and `eval` (M10, M11), hardcoded file paths and potential secret exposure via `os.system` (M13), and dangerous bare `except` clauses (M15). It also includes unused functions and imports (M6) and style issues (M5). A compilation check (M16) and general quality score (M4) are standard."
+        }
+      ],
+      "report_length": 4318
+    },
+    "bm_080.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected for general code quality and style compliance. M10 and M13 are critical due to the use of `eval()` and hardcoded strings which pose security risks. M15 is relevant to detect the bug-prone pattern of mutable default arguments in `batch_render` and the hardcoded integer assignment."
+        }
+      ],
+      "report_length": 2484
+    },
+    "bm_081.py": {
+      "metrics_selected": [
+        "M16"
+      ],
+      "total_metrics": 1,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16"
+          ],
+          "reasoning": "Default: LLM response could not be parsed"
+        }
+      ],
+      "report_length": 4431
+    },
+    "bm_082.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4, M5, and M15 are selected due to severe PEP 8 violations (e.g., `USER_SECRET` in uppercase, `conn` variable naming), style issues, and bug-prone patterns like mutable default arguments and hardcoded secrets. M10 and M13 are critical because the code contains hardcoded secrets (`USER_SECRET`) and uses unsafe SQL string formatting (SQL injection) and insecure hashing (MD5)."
+        }
+      ],
+      "report_length": 3042
+    },
+    "bm_083.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M13",
+            "M15"
+          ],
+          "reasoning": "M16 is required for syntax validation. M4 and M5 are selected for general code quality and style compliance. M10 and M13 are critical due to the presence of hardcoded secrets (HOOK_SECRET) and the use of `pickle` for untrusted data, which poses security risks. M15 is relevant because the code exhibits bug-prone patterns, specifically mutable default arguments (`items=[]`, `handlers={}`) and a bare `except` clause in `parse_json`."
+        }
+      ],
+      "report_length": 3351
+    },
+    "bm_084.py": {
+      "metrics_selected": [
+        "M15",
+        "M16",
+        "M2",
+        "M4",
+        "M5",
+        "M9"
+      ],
+      "total_metrics": 6,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M2",
+            "M4",
+            "M5",
+            "M9",
+            "M15"
+          ],
+          "reasoning": "The code contains deeply nested conditional logic and multiple exception handlers, making Cognitive Complexity (M2) and Cyclomatic Complexity (M4) relevant. It lacks docstrings for public functions, requiring Docstring Coverage (M9). It has hardcoded logic and potential type mismatches (e.g., assigning bool to str), triggering Bug-Prone Patterns (M15) and Style Violations (M5). A compilation check (M16) is mandatory."
+        }
+      ],
+      "report_length": 3029
+    },
+    "bm_085.py": {
+      "metrics_selected": [
+        "M10",
+        "M11",
+        "M13",
+        "M15",
+        "M16",
+        "M4",
+        "M5",
+        "M6"
+      ],
+      "total_metrics": 8,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M11",
+            "M13",
+            "M15",
+            "M6"
+          ],
+          "reasoning": "The code uses dangerous functions like `subprocess.call` with `shell=True`, `exec`, and `pickle` for untrusted data, triggering security metrics (M10, M11, M13). It contains obvious dead code (unused imports, functions) and style issues (M6, M5). The logic involves exception handling and control flow requiring complexity and aggregate quality checks (M4, M15). Compilation check is standard (M16)."
+        }
+      ],
+      "report_length": 4543
+    },
+    "bm_086.py": {
+      "metrics_selected": [
+        "M16",
+        "M4",
+        "M5",
+        "M8",
+        "M9"
+      ],
+      "total_metrics": 5,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M9",
+            "M8"
+          ],
+          "reasoning": "M16 is required for all files. M4 and M5 are selected to verify overall quality and PEP 8 style compliance. M9 is selected because the code contains public functions that must be documented. M8 is selected because the code uses type hints (e.g., `Optional[float]`) which require type checking validation."
+        }
+      ],
+      "report_length": 1545
+    },
+    "bm_087.py": {
+      "metrics_selected": [
+        "M16",
+        "M4",
+        "M5",
+        "M9"
+      ],
+      "total_metrics": 4,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M9"
+          ],
+          "reasoning": "M16 ensures syntax validity. M4 provides an overall quality score for this utility module. M5 checks for PEP 8 compliance, which is critical for standard library-style code. M9 is selected because the code contains public functions that must be documented, and the metric verifies the existing docstrings are present and complete."
+        }
+      ],
+      "report_length": 2342
+    },
+    "bm_088.py": {
+      "metrics_selected": [
+        "M16",
+        "M4",
+        "M5",
+        "M9"
+      ],
+      "total_metrics": 4,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M9"
+          ],
+          "reasoning": "The code is a utility module with simple, flat functions. M16 is required for syntax validation. M4 provides a general quality score. M5 checks for PEP 8 style compliance (e.g., type hint formatting). M9 is selected because the code contains public functions and classes that must be documented, and the module docstring is present but function docstring coverage needs verification."
+        }
+      ],
+      "report_length": 1917
+    },
+    "bm_089.py": {
+      "metrics_selected": [
+        "M16",
+        "M4",
+        "M5",
+        "M9"
+      ],
+      "total_metrics": 4,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M9"
+          ],
+          "reasoning": "The code is a utility module with well-documented functions (M9). It uses type hints (M4, M5) and standard library imports. No security risks, secrets, or external dependencies are present, so security and dependency metrics are excluded."
+        }
+      ],
+      "report_length": 2091
+    },
+    "bm_090.py": {
+      "metrics_selected": [
+        "M16",
+        "M4",
+        "M5",
+        "M8",
+        "M9"
+      ],
+      "total_metrics": 5,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M9",
+            "M8"
+          ],
+          "reasoning": "The code is a well-documented module implementing sorting algorithms with type hints. M16 ensures syntax validity. M4 provides an overall quality assessment. M5 checks PEP 8 compliance (e.g., docstring style). M9 verifies that all public functions have docstrings, which are present here. M8 validates the correctness of the provided type hints (e.g., `list[int]`)."
+        }
+      ],
+      "report_length": 2665
+    },
+    "bm_091.py": {
+      "metrics_selected": [
+        "M16",
+        "M4",
+        "M5",
+        "M9"
+      ],
+      "total_metrics": 4,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M9"
+          ],
+          "reasoning": "The code is a well-documented data structure implementation with no complex logic, security risks, or external dependencies. M16 ensures syntax validity. M4 provides a general quality score. M5 checks for style compliance (PEP 8), which is relevant for library code. M9 is selected because the code contains public methods and classes, and verifying docstring coverage is a key quality check for this type of utility code."
+        }
+      ],
+      "report_length": 2402
+    },
+    "bm_092.py": {
+      "metrics_selected": [
+        "M16",
+        "M4",
+        "M5",
+        "M9"
+      ],
+      "total_metrics": 4,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M9"
+          ],
+          "reasoning": "M16 ensures syntax validity. M4 provides an overall quality score for this well-structured module. M5 checks PEP 8 compliance, specifically for the type hint `list[int]` which requires Python 3.9+. M9 is selected because the code contains public functions but lacks docstrings for the `linear_search`, `find_min`, and `find_max` functions."
+        }
+      ],
+      "report_length": 2270
+    },
+    "bm_093.py": {
+      "metrics_selected": [
+        "M10",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 4,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10"
+          ],
+          "reasoning": "M16 is required for all files. M4 and M5 are selected to check for general code quality and PEP 8 style compliance. M10 is selected because the code uses `requests.get` to fetch external data, which is a common vector for security vulnerabilities (e.g., unvalidated URLs, lack of HTTPS enforcement) that Bandit can detect."
+        }
+      ],
+      "report_length": 1754
+    },
+    "bm_094.py": {
+      "metrics_selected": [
+        "M10",
+        "M16",
+        "M4",
+        "M5",
+        "M9"
+      ],
+      "total_metrics": 5,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M9",
+            "M10"
+          ],
+          "reasoning": "M16 ensures syntax validity. M4 and M5 check general code quality and PEP 8 style compliance. M9 is selected because both public functions have docstrings, but coverage is a key metric for this file. M10 is critical because the code uses `yaml.safe_load` and `yaml.dump`, which are known vectors for arbitrary code execution if the YAML file contains untrusted data, a specific security risk Bandit detects."
+        }
+      ],
+      "report_length": 1781
+    },
+    "bm_095.py": {
+      "metrics_selected": [
+        "M10",
+        "M13",
+        "M16",
+        "M4",
+        "M5"
+      ],
+      "total_metrics": 5,
+      "iterations": 1,
+      "iteration_log": [
+        {
+          "iteration": 1,
+          "metrics_selected": [
+            "M16",
+            "M4",
+            "M5",
+            "M10",
+            "M13"
+          ],
+          "reasoning": "The code is a basic API client using the `requests` library. M16 is required for syntax validation. M4 and M5 are relevant for general code quality and PEP 8 style compliance. M10 is critical because the code uses `requests` without visible SSL verification or input sanitization, posing potential security risks. M13 is selected because the code handles external data (URLs, headers) which could be vectors for secret leakage or configuration errors, and the file itself is named with \"vulnerable\" in the docstring, suggesting a security audit context."
+        }
+      ],
+      "report_length": 2907
+    }
+  },
+  "completed_at": "2026-05-02T02:32:38.140237",
+  "total_time_seconds": 5681.6,
+  "total_errors": 0
+}

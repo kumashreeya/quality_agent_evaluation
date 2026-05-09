@@ -1,0 +1,85 @@
+## Quality Report
+
+### Overall Assessment
+4 PASS, 1 WARN, 7 FAIL
+
+### Complexity
+No complexity metrics were run for this analysis.
+
+### Code Quality
+**M4: Pylint Aggregate Score**
+*   **Judgment:** WARN
+*   **Value:** 5.66
+*   **Key Findings:** The codebase has a significant number of issues, totaling 44 findings. The breakdown shows 12 warnings, 6 refactor suggestions, and 25 convention violations. Major issues include missing docstrings for nearly every function and class, too many nested blocks (10/5) and branches (28/12) in `process_data`, and invalid naming conventions for variables like `x`, `y`, and `z`.
+*   **Measure:** Score ≥ 8.0 (PASS), 5.0 – 7.9 (WARN), < 5.0 (FAIL)
+
+**M5: Style Violations (PEP 8)**
+*   **Judgment:** FAIL
+*   **Value:** 4
+*   **Key Findings:** Four specific style violations were detected. These include multiple statements on one line using semicolons, the use of an ambiguous variable name `l`, and the use of a bare `except` clause which catches all exceptions indiscriminately.
+*   **Measure:** 0 violations (PASS), Any violation (FAIL)
+
+**M6: Dead Code**
+*   **Judgment:** FAIL
+*   **Value:** 23
+*   **Key Findings:** A large amount of dead code was identified, including 2 unused imports (`json`, `sys`), 2 unused variables (`API_KEY`, `DB_PASSWORD`), and 18 unused functions or methods. This suggests that much of the code in the file is not currently being executed or utilized.
+*   **Measure:** 0 unused items (PASS), Any unused item ≥60% confidence (FAIL)
+
+**M7: Code Duplication**
+*   **Judgment:** PASS
+*   **Value:** 0
+*   **Key Findings:** No duplicate code blocks were found.
+*   **Measure:** 0 duplicate blocks (PASS), Any duplicate block ≥4 similar lines (FAIL)
+
+**M8: Type Errors**
+*   **Judgment:** FAIL
+*   **Value:** 2
+*   **Key Findings:** Two type errors were detected in the `add_numbers` function. The function expects `int` arguments but is being called with string arguments ("hello", "world"), which will cause a runtime error.
+*   **Measure:** 0 type errors (PASS), Any type error (FAIL)
+
+**M9: Docstring Coverage**
+*   **Judgment:** FAIL
+*   **Value:** 5.3
+*   **Key Findings:** Documentation coverage is extremely low at 5.3%. Out of 19 functions and classes analyzed, only 18 are missing docstrings. This includes all helper functions, the main logic functions, and the class definition.
+*   **Measure:** Coverage ≥ 80% (PASS), 50–79% (WARN), < 50% (FAIL)
+
+### Security
+**M10: Bandit Security Findings**
+*   **Judgment:** FAIL
+*   **Value:** 9
+*   **Key Findings:** Nine security issues were flagged. Critical high-severity issues include starting a process with a shell (`shell=True`) which allows command injection, and using a weak MD5 hash for password hashing. Medium-severity issues include hardcoded SQL expressions and the use of the unsafe `pickle` module for deserialization.
+*   **Measure:** 0 HIGH + 0 MEDIUM findings (PASS), 0 HIGH, ≤3 MEDIUM, or any LOW only (WARN), Any HIGH, or > 3 MEDIUM (FAIL)
+
+**M11: Semgrep Security Patterns**
+*   **Judgment:** PASS
+*   **Value:** 0
+*   **Key Findings:** No security patterns defined in the Semgrep configuration were triggered.
+*   **Measure:** 0 ERROR + 0 WARNING (PASS), ≤3 WARNING, 0 ERROR (WARN), Any ERROR, or > 3 WARNING (FAIL)
+
+**M12: OWASP Top 10 Hits**
+*   **Judgment:** PASS
+*   **Value:** 0
+*   **Key Findings:** No direct hits to the OWASP Top 10 vulnerabilities were detected by this specific scanner.
+*   **Measure:** 0 OWASP Top 10 hits (PASS), Any OWASP Top 10 hit (FAIL)
+
+**M13: Hardcoded Secrets**
+*   **Judgment:** FAIL
+*   **Value:** 2
+*   **Key Findings:** Two instances of hardcoded secrets were detected. These correspond to the `API_KEY` and `DB_PASSWORD` variables defined at the top of the file.
+*   **Measure:** 0 secrets detected (PASS), Any secret detected (FAIL)
+
+### Reliability
+**M15: Bug-Prone Patterns (Bugbear)**
+*   **Judgment:** FAIL
+*   **Value:** 1
+*   **Key Findings:** One bug-prone pattern was identified: using a mutable data structure (a list) as a default argument value in the `mutable_default` function. This is a common source of bugs where state persists between function calls unexpectedly.
+*   **Measure:** 0 bug-prone patterns (PASS), Any bug-prone pattern (FAIL)
+
+### Recommendations
+1.  **Fix Critical Security Vulnerabilities (High Severity):** Immediately address the command injection risks in `run_command` by avoiding `shell=True` and using argument lists for `subprocess`. Replace the weak MD5 hash with a secure algorithm like `bcrypt` or `argon2`.
+2.  **Remove Hardcoded Secrets:** Move `API_KEY` and `DB_PASSWORD` to environment variables or a secure secrets manager. Never store credentials directly in the source code.
+3.  **Refactor `process_data`:** The function is too complex with excessive nesting (10 levels) and branches (28). Refactor this logic into smaller, single-purpose helper functions to improve readability and maintainability.
+4.  **Add Documentation:** Write docstrings for all public functions, classes, and methods to improve code clarity and support for other developers.
+5.  **Fix Type Safety:** Correct the type mismatch in `add_numbers` by ensuring it receives integers, or update the function signature to accept strings if that was the intent.
+6.  **Clean Up Dead Code:** Remove unused imports, variables, and functions that are not currently in use to reduce confusion and maintenance burden.
+7.  **Fix Mutable Default Arguments:** Change the default argument in `mutable_default` from a list to `None` and initialize the list inside the function if necessary.

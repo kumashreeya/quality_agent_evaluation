@@ -1,0 +1,62 @@
+======================================================================
+  AGENT 2: Papers RAG (Single-Pass)
+  Papers RAG · No iteration · Research-informed agent
+======================================================================
+
+[Step 1] Provide Python code to analyze.
+  Option A: Type a file path (e.g., my_script.py)
+  Option B: Type 'paste' to paste code directly
+
+  Your choice: 
+  Loaded 3529 characters from test_bad_code.py
+
+[Step 2] Validating code...
+  Code is valid Python. ✓
+
+[Step 3] Choose analysis mode:
+  (M) MANUAL — you pick which metrics to run. No LLM needed.
+  (A) AUTO   — LLM reads the code and picks metrics for you.
+
+  Your choice (M/A): 
+======================================================================
+  AUTO MODE — Papers RAG + LLM selects metrics and generates report
+======================================================================
+
+[RAG] Generating search query from code...
+[RAG] Query: Python code quality analysis os sys json pickle subprocess hashlib re unused_helper process_data badlyNamedFunction add_numbers mutable_default bare_except unsafe_deserialize run_command weak_hash get_user calculate_area_v1 calculate_area_v2 no_docs_function_a no_docs_function_b no_docs_function_c UndocumentedClass method_a method_b
+[RAG] Searching Papers RAG...
+Traceback (most recent call last):
+  File "/Users/shreeyakalidindi/Desktop/quality_agent/agent_2_papers_rag.py", line 1038, in <module>
+    interactive()
+    ~~~~~~~~~~~^^
+  File "/Users/shreeyakalidindi/Desktop/quality_agent/agent_2_papers_rag.py", line 852, in interactive
+    run_auto_interactive(code, filepath)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/shreeyakalidindi/Desktop/quality_agent/agent_2_papers_rag.py", line 932, in run_auto_interactive
+    rag_context = search_papers_rag(rag_query)
+  File "/Users/shreeyakalidindi/Desktop/quality_agent/config.py", line 466, in search_papers_rag
+    rag = _get_papers_rag()
+  File "/Users/shreeyakalidindi/Desktop/quality_agent/config.py", line 386, in _get_papers_rag
+    from rag_papers import PapersRAG
+  File "/Users/shreeyakalidindi/Desktop/quality_agent/rag_papers.py", line 27, in <module>
+    import chromadb
+  File "/Users/shreeyakalidindi/Desktop/quality_agent/venv/lib/python3.13/site-packages/chromadb/__init__.py", line 3, in <module>
+    from chromadb.api.client import Client as ClientCreator
+  File "/Users/shreeyakalidindi/Desktop/quality_agent/venv/lib/python3.13/site-packages/chromadb/api/__init__.py", line 1, in <module>
+    from chromadb.api.types import *  # noqa: F401, F403
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shreeyakalidindi/Desktop/quality_agent/venv/lib/python3.13/site-packages/chromadb/api/types.py", line 20, in <module>
+    from numpy.typing import NDArray
+  File "/Users/shreeyakalidindi/Desktop/quality_agent/venv/lib/python3.13/site-packages/numpy/__init__.py", line 457, in <module>
+    from . import lib, matrixlib as _mat
+  File "/Users/shreeyakalidindi/Desktop/quality_agent/venv/lib/python3.13/site-packages/numpy/lib/__init__.py", line 18, in <module>
+    from . import (
+    ...<23 lines>...
+    )
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1022, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1155, in get_code
+  File "<frozen importlib._bootstrap_external>", line 784, in _compile_bytecode
+KeyboardInterrupt

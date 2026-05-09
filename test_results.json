@@ -1,0 +1,1685 @@
+[
+  {
+    "metric_id": "M1",
+    "metric_name": "Cyclomatic Complexity",
+    "tool": "Radon",
+    "status": "completed",
+    "value": 2.33,
+    "details": {
+      "functions": [
+        {
+          "name": "process_data",
+          "type": "function",
+          "complexity": 19,
+          "rank": "C",
+          "line": 19
+        },
+        {
+          "name": "calculate_area_v1",
+          "type": "function",
+          "complexity": 3,
+          "rank": "A",
+          "line": 101
+        },
+        {
+          "name": "calculate_area_v2",
+          "type": "function",
+          "complexity": 3,
+          "rank": "A",
+          "line": 109
+        },
+        {
+          "name": "bare_except",
+          "type": "function",
+          "complexity": 2,
+          "rank": "A",
+          "line": 81
+        },
+        {
+          "name": "UndocumentedClass",
+          "type": "class",
+          "complexity": 2,
+          "rank": "A",
+          "line": 126
+        },
+        {
+          "name": "unused_helper",
+          "type": "function",
+          "complexity": 1,
+          "rank": "A",
+          "line": 16
+        },
+        {
+          "name": "badlyNamedFunction",
+          "type": "function",
+          "complexity": 1,
+          "rank": "A",
+          "line": 67
+        },
+        {
+          "name": "add_numbers",
+          "type": "function",
+          "complexity": 1,
+          "rank": "A",
+          "line": 72
+        },
+        {
+          "name": "mutable_default",
+          "type": "function",
+          "complexity": 1,
+          "rank": "A",
+          "line": 77
+        },
+        {
+          "name": "unsafe_deserialize",
+          "type": "function",
+          "complexity": 1,
+          "rank": "A",
+          "line": 87
+        },
+        {
+          "name": "run_command",
+          "type": "function",
+          "complexity": 1,
+          "rank": "A",
+          "line": 90
+        },
+        {
+          "name": "weak_hash",
+          "type": "function",
+          "complexity": 1,
+          "rank": "A",
+          "line": 94
+        },
+        {
+          "name": "get_user",
+          "type": "function",
+          "complexity": 1,
+          "rank": "A",
+          "line": 97
+        },
+        {
+          "name": "no_docs_function_a",
+          "type": "function",
+          "complexity": 1,
+          "rank": "A",
+          "line": 117
+        },
+        {
+          "name": "no_docs_function_b",
+          "type": "function",
+          "complexity": 1,
+          "rank": "A",
+          "line": 120
+        },
+        {
+          "name": "no_docs_function_c",
+          "type": "function",
+          "complexity": 1,
+          "rank": "A",
+          "line": 123
+        },
+        {
+          "name": "method_a",
+          "type": "method",
+          "complexity": 1,
+          "rank": "A",
+          "line": 127
+        },
+        {
+          "name": "method_b",
+          "type": "method",
+          "complexity": 1,
+          "rank": "A",
+          "line": 129
+        }
+      ],
+      "total_functions": 18
+    }
+  },
+  {
+    "metric_id": "M2",
+    "metric_name": "Cognitive Complexity",
+    "tool": "Complexipy",
+    "status": "completed",
+    "value": 98,
+    "details": {
+      "functions": [
+        {
+          "name": "unused_helper",
+          "complexity": 0,
+          "line_start": 16,
+          "line_end": 17
+        },
+        {
+          "name": "process_data",
+          "complexity": 93,
+          "line_start": 19,
+          "line_end": 64
+        },
+        {
+          "name": "badlyNamedFunction",
+          "complexity": 0,
+          "line_start": 67,
+          "line_end": 70
+        },
+        {
+          "name": "add_numbers",
+          "complexity": 0,
+          "line_start": 72,
+          "line_end": 73
+        },
+        {
+          "name": "mutable_default",
+          "complexity": 0,
+          "line_start": 77,
+          "line_end": 79
+        },
+        {
+          "name": "bare_except",
+          "complexity": 1,
+          "line_start": 81,
+          "line_end": 85
+        },
+        {
+          "name": "unsafe_deserialize",
+          "complexity": 0,
+          "line_start": 87,
+          "line_end": 88
+        },
+        {
+          "name": "run_command",
+          "complexity": 0,
+          "line_start": 90,
+          "line_end": 92
+        },
+        {
+          "name": "weak_hash",
+          "complexity": 0,
+          "line_start": 94,
+          "line_end": 95
+        },
+        {
+          "name": "get_user",
+          "complexity": 0,
+          "line_start": 97,
+          "line_end": 99
+        },
+        {
+          "name": "calculate_area_v1",
+          "complexity": 2,
+          "line_start": 101,
+          "line_end": 107
+        },
+        {
+          "name": "calculate_area_v2",
+          "complexity": 2,
+          "line_start": 109,
+          "line_end": 115
+        },
+        {
+          "name": "no_docs_function_a",
+          "complexity": 0,
+          "line_start": 117,
+          "line_end": 118
+        },
+        {
+          "name": "no_docs_function_b",
+          "complexity": 0,
+          "line_start": 120,
+          "line_end": 121
+        },
+        {
+          "name": "no_docs_function_c",
+          "complexity": 0,
+          "line_start": 123,
+          "line_end": 124
+        },
+        {
+          "name": "UndocumentedClass::method_a",
+          "complexity": 0,
+          "line_start": 127,
+          "line_end": 128
+        },
+        {
+          "name": "UndocumentedClass::method_b",
+          "complexity": 0,
+          "line_start": 129,
+          "line_end": 130
+        }
+      ],
+      "total_functions": 17
+    }
+  },
+  {
+    "metric_id": "M3",
+    "metric_name": "Maintainability Index",
+    "tool": "Radon",
+    "status": "completed",
+    "value": 44.25,
+    "details": {
+      "rank": "A"
+    }
+  },
+  {
+    "metric_id": "M4",
+    "metric_name": "Pylint Aggregate Score",
+    "tool": "Pylint",
+    "status": "completed",
+    "value": 5.656565656565657,
+    "details": {
+      "total_findings": 43,
+      "by_category": {
+        "fatal": 0,
+        "error": 0,
+        "warning": 12,
+        "refactor": 6,
+        "convention": 25,
+        "info": 0
+      },
+      "findings": [
+        {
+          "type": "convention",
+          "symbol": "missing-function-docstring",
+          "message": "Missing function or method docstring",
+          "messageId": "C0116",
+          "confidence": "HIGH",
+          "module": "test_bad_code",
+          "obj": "unused_helper",
+          "line": 16,
+          "column": 0,
+          "endLine": 16,
+          "endColumn": 17,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "convention",
+          "symbol": "missing-function-docstring",
+          "message": "Missing function or method docstring",
+          "messageId": "C0116",
+          "confidence": "HIGH",
+          "module": "test_bad_code",
+          "obj": "process_data",
+          "line": 19,
+          "column": 0,
+          "endLine": 19,
+          "endColumn": 16,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "refactor",
+          "symbol": "too-many-arguments",
+          "message": "Too many arguments (6/5)",
+          "messageId": "R0913",
+          "confidence": "UNDEFINED",
+          "module": "test_bad_code",
+          "obj": "process_data",
+          "line": 19,
+          "column": 0,
+          "endLine": 19,
+          "endColumn": 16,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "refactor",
+          "symbol": "too-many-positional-arguments",
+          "message": "Too many positional arguments (6/5)",
+          "messageId": "R0917",
+          "confidence": "HIGH",
+          "module": "test_bad_code",
+          "obj": "process_data",
+          "line": 19,
+          "column": 0,
+          "endLine": 19,
+          "endColumn": 16,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "warning",
+          "symbol": "redefined-outer-name",
+          "message": "Redefining name 'result' from outer scope (line 75)",
+          "messageId": "W0621",
+          "confidence": "UNDEFINED",
+          "module": "test_bad_code",
+          "obj": "process_data",
+          "line": 20,
+          "column": 4,
+          "endLine": 20,
+          "endColumn": 10,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "refactor",
+          "symbol": "too-many-nested-blocks",
+          "message": "Too many nested blocks (10/5)",
+          "messageId": "R1702",
+          "confidence": "UNDEFINED",
+          "module": "test_bad_code",
+          "obj": "process_data",
+          "line": 21,
+          "column": 4,
+          "endLine": 63,
+          "endColumn": 35,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "refactor",
+          "symbol": "too-many-nested-blocks",
+          "message": "Too many nested blocks (8/5)",
+          "messageId": "R1702",
+          "confidence": "UNDEFINED",
+          "module": "test_bad_code",
+          "obj": "process_data",
+          "line": 21,
+          "column": 4,
+          "endLine": 63,
+          "endColumn": 35,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "refactor",
+          "symbol": "too-many-nested-blocks",
+          "message": "Too many nested blocks (8/5)",
+          "messageId": "R1702",
+          "confidence": "UNDEFINED",
+          "module": "test_bad_code",
+          "obj": "process_data",
+          "line": 21,
+          "column": 4,
+          "endLine": 63,
+          "endColumn": 35,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "refactor",
+          "symbol": "too-many-branches",
+          "message": "Too many branches (28/12)",
+          "messageId": "R0912",
+          "confidence": "UNDEFINED",
+          "module": "test_bad_code",
+          "obj": "process_data",
+          "line": 19,
+          "column": 0,
+          "endLine": 19,
+          "endColumn": 16,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "convention",
+          "symbol": "invalid-name",
+          "message": "Constant name \"x\" doesn't conform to UPPER_CASE naming style",
+          "messageId": "C0103",
+          "confidence": "HIGH",
+          "module": "test_bad_code",
+          "obj": "",
+          "line": 66,
+          "column": 0,
+          "endLine": 66,
+          "endColumn": 1,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "convention",
+          "symbol": "multiple-statements",
+          "message": "More than one statement on a single line",
+          "messageId": "C0321",
+          "confidence": "HIGH",
+          "module": "test_bad_code",
+          "obj": "",
+          "line": 66,
+          "column": 4,
+          "endLine": 66,
+          "endColumn": 7,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "convention",
+          "symbol": "invalid-name",
+          "message": "Constant name \"y\" doesn't conform to UPPER_CASE naming style",
+          "messageId": "C0103",
+          "confidence": "HIGH",
+          "module": "test_bad_code",
+          "obj": "",
+          "line": 66,
+          "column": 4,
+          "endLine": 66,
+          "endColumn": 5,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "convention",
+          "symbol": "invalid-name",
+          "message": "Constant name \"z\" doesn't conform to UPPER_CASE naming style",
+          "messageId": "C0103",
+          "confidence": "HIGH",
+          "module": "test_bad_code",
+          "obj": "",
+          "line": 66,
+          "column": 8,
+          "endLine": 66,
+          "endColumn": 9,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "convention",
+          "symbol": "missing-function-docstring",
+          "message": "Missing function or method docstring",
+          "messageId": "C0116",
+          "confidence": "HIGH",
+          "module": "test_bad_code",
+          "obj": "badlyNamedFunction",
+          "line": 67,
+          "column": 0,
+          "endLine": 67,
+          "endColumn": 22,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "convention",
+          "symbol": "invalid-name",
+          "message": "Function name \"badlyNamedFunction\" doesn't conform to snake_case naming style",
+          "messageId": "C0103",
+          "confidence": "HIGH",
+          "module": "test_bad_code",
+          "obj": "badlyNamedFunction",
+          "line": 67,
+          "column": 0,
+          "endLine": 67,
+          "endColumn": 22,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "convention",
+          "symbol": "import-outside-toplevel",
+          "message": "Import outside toplevel (re)",
+          "messageId": "C0415",
+          "confidence": "UNDEFINED",
+          "module": "test_bad_code",
+          "obj": "badlyNamedFunction",
+          "line": 68,
+          "column": 4,
+          "endLine": 68,
+          "endColumn": 14,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "warning",
+          "symbol": "unused-import",
+          "message": "Unused import re",
+          "messageId": "W0611",
+          "confidence": "UNDEFINED",
+          "module": "test_bad_code",
+          "obj": "badlyNamedFunction",
+          "line": 68,
+          "column": 4,
+          "endLine": 68,
+          "endColumn": 14,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "warning",
+          "symbol": "unused-variable",
+          "message": "Unused variable 'l'",
+          "messageId": "W0612",
+          "confidence": "UNDEFINED",
+          "module": "test_bad_code",
+          "obj": "badlyNamedFunction",
+          "line": 69,
+          "column": 4,
+          "endLine": 69,
+          "endColumn": 5,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "convention",
+          "symbol": "missing-function-docstring",
+          "message": "Missing function or method docstring",
+          "messageId": "C0116",
+          "confidence": "HIGH",
+          "module": "test_bad_code",
+          "obj": "add_numbers",
+          "line": 72,
+          "column": 0,
+          "endLine": 72,
+          "endColumn": 15,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "convention",
+          "symbol": "invalid-name",
+          "message": "Constant name \"result\" doesn't conform to UPPER_CASE naming style",
+          "messageId": "C0103",
+          "confidence": "HIGH",
+          "module": "test_bad_code",
+          "obj": "",
+          "line": 75,
+          "column": 0,
+          "endLine": 75,
+          "endColumn": 6,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "convention",
+          "symbol": "missing-function-docstring",
+          "message": "Missing function or method docstring",
+          "messageId": "C0116",
+          "confidence": "HIGH",
+          "module": "test_bad_code",
+          "obj": "mutable_default",
+          "line": 77,
+          "column": 0,
+          "endLine": 77,
+          "endColumn": 19,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "warning",
+          "symbol": "dangerous-default-value",
+          "message": "Dangerous default value [] as argument",
+          "messageId": "W0102",
+          "confidence": "UNDEFINED",
+          "module": "test_bad_code",
+          "obj": "mutable_default",
+          "line": 77,
+          "column": 0,
+          "endLine": 77,
+          "endColumn": 19,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "convention",
+          "symbol": "missing-function-docstring",
+          "message": "Missing function or method docstring",
+          "messageId": "C0116",
+          "confidence": "HIGH",
+          "module": "test_bad_code",
+          "obj": "bare_except",
+          "line": 81,
+          "column": 0,
+          "endLine": 81,
+          "endColumn": 15,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "warning",
+          "symbol": "redefined-outer-name",
+          "message": "Redefining name 'x' from outer scope (line 66)",
+          "messageId": "W0621",
+          "confidence": "UNDEFINED",
+          "module": "test_bad_code",
+          "obj": "bare_except",
+          "line": 83,
+          "column": 8,
+          "endLine": 83,
+          "endColumn": 9,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "warning",
+          "symbol": "bare-except",
+          "message": "No exception type(s) specified",
+          "messageId": "W0702",
+          "confidence": "HIGH",
+          "module": "test_bad_code",
+          "obj": "bare_except",
+          "line": 84,
+          "column": 4,
+          "endLine": 85,
+          "endColumn": 12,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "warning",
+          "symbol": "unused-variable",
+          "message": "Unused variable 'x'",
+          "messageId": "W0612",
+          "confidence": "UNDEFINED",
+          "module": "test_bad_code",
+          "obj": "bare_except",
+          "line": 83,
+          "column": 8,
+          "endLine": 83,
+          "endColumn": 9,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "convention",
+          "symbol": "missing-function-docstring",
+          "message": "Missing function or method docstring",
+          "messageId": "C0116",
+          "confidence": "HIGH",
+          "module": "test_bad_code",
+          "obj": "unsafe_deserialize",
+          "line": 87,
+          "column": 0,
+          "endLine": 87,
+          "endColumn": 22,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "convention",
+          "symbol": "missing-function-docstring",
+          "message": "Missing function or method docstring",
+          "messageId": "C0116",
+          "confidence": "HIGH",
+          "module": "test_bad_code",
+          "obj": "run_command",
+          "line": 90,
+          "column": 0,
+          "endLine": 90,
+          "endColumn": 15,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "convention",
+          "symbol": "missing-function-docstring",
+          "message": "Missing function or method docstring",
+          "messageId": "C0116",
+          "confidence": "HIGH",
+          "module": "test_bad_code",
+          "obj": "weak_hash",
+          "line": 94,
+          "column": 0,
+          "endLine": 94,
+          "endColumn": 13,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "convention",
+          "symbol": "missing-function-docstring",
+          "message": "Missing function or method docstring",
+          "messageId": "C0116",
+          "confidence": "HIGH",
+          "module": "test_bad_code",
+          "obj": "get_user",
+          "line": 97,
+          "column": 0,
+          "endLine": 97,
+          "endColumn": 12,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "convention",
+          "symbol": "missing-function-docstring",
+          "message": "Missing function or method docstring",
+          "messageId": "C0116",
+          "confidence": "HIGH",
+          "module": "test_bad_code",
+          "obj": "calculate_area_v1",
+          "line": 101,
+          "column": 0,
+          "endLine": 101,
+          "endColumn": 21,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "convention",
+          "symbol": "missing-function-docstring",
+          "message": "Missing function or method docstring",
+          "messageId": "C0116",
+          "confidence": "HIGH",
+          "module": "test_bad_code",
+          "obj": "calculate_area_v2",
+          "line": 109,
+          "column": 0,
+          "endLine": 109,
+          "endColumn": 21,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "convention",
+          "symbol": "missing-function-docstring",
+          "message": "Missing function or method docstring",
+          "messageId": "C0116",
+          "confidence": "HIGH",
+          "module": "test_bad_code",
+          "obj": "no_docs_function_a",
+          "line": 117,
+          "column": 0,
+          "endLine": 117,
+          "endColumn": 22,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "warning",
+          "symbol": "redefined-outer-name",
+          "message": "Redefining name 'x' from outer scope (line 66)",
+          "messageId": "W0621",
+          "confidence": "UNDEFINED",
+          "module": "test_bad_code",
+          "obj": "no_docs_function_a",
+          "line": 117,
+          "column": 23,
+          "endLine": 117,
+          "endColumn": 24,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "convention",
+          "symbol": "missing-function-docstring",
+          "message": "Missing function or method docstring",
+          "messageId": "C0116",
+          "confidence": "HIGH",
+          "module": "test_bad_code",
+          "obj": "no_docs_function_b",
+          "line": 120,
+          "column": 0,
+          "endLine": 120,
+          "endColumn": 22,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "warning",
+          "symbol": "redefined-outer-name",
+          "message": "Redefining name 'x' from outer scope (line 66)",
+          "messageId": "W0621",
+          "confidence": "UNDEFINED",
+          "module": "test_bad_code",
+          "obj": "no_docs_function_b",
+          "line": 120,
+          "column": 23,
+          "endLine": 120,
+          "endColumn": 24,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "warning",
+          "symbol": "redefined-outer-name",
+          "message": "Redefining name 'y' from outer scope (line 66)",
+          "messageId": "W0621",
+          "confidence": "UNDEFINED",
+          "module": "test_bad_code",
+          "obj": "no_docs_function_b",
+          "line": 120,
+          "column": 26,
+          "endLine": 120,
+          "endColumn": 27,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "convention",
+          "symbol": "missing-function-docstring",
+          "message": "Missing function or method docstring",
+          "messageId": "C0116",
+          "confidence": "HIGH",
+          "module": "test_bad_code",
+          "obj": "no_docs_function_c",
+          "line": 123,
+          "column": 0,
+          "endLine": 123,
+          "endColumn": 22,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "convention",
+          "symbol": "missing-class-docstring",
+          "message": "Missing class docstring",
+          "messageId": "C0115",
+          "confidence": "HIGH",
+          "module": "test_bad_code",
+          "obj": "UndocumentedClass",
+          "line": 126,
+          "column": 0,
+          "endLine": 126,
+          "endColumn": 23,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "convention",
+          "symbol": "missing-function-docstring",
+          "message": "Missing function or method docstring",
+          "messageId": "C0116",
+          "confidence": "INFERENCE",
+          "module": "test_bad_code",
+          "obj": "UndocumentedClass.method_a",
+          "line": 127,
+          "column": 4,
+          "endLine": 127,
+          "endColumn": 16,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "convention",
+          "symbol": "missing-function-docstring",
+          "message": "Missing function or method docstring",
+          "messageId": "C0116",
+          "confidence": "INFERENCE",
+          "module": "test_bad_code",
+          "obj": "UndocumentedClass.method_b",
+          "line": 129,
+          "column": 4,
+          "endLine": 129,
+          "endColumn": 16,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "warning",
+          "symbol": "unused-import",
+          "message": "Unused import sys",
+          "messageId": "W0611",
+          "confidence": "UNDEFINED",
+          "module": "test_bad_code",
+          "obj": "",
+          "line": 7,
+          "column": 0,
+          "endLine": 7,
+          "endColumn": 10,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        },
+        {
+          "type": "warning",
+          "symbol": "unused-import",
+          "message": "Unused import json",
+          "messageId": "W0611",
+          "confidence": "UNDEFINED",
+          "module": "test_bad_code",
+          "obj": "",
+          "line": 8,
+          "column": 0,
+          "endLine": 8,
+          "endColumn": 11,
+          "path": "test_bad_code.py",
+          "absolutePath": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py"
+        }
+      ]
+    }
+  },
+  {
+    "metric_id": "M5",
+    "metric_name": "Style Violations (PEP 8)",
+    "tool": "Ruff",
+    "status": "completed",
+    "value": 4,
+    "details": {
+      "violations": [
+        {
+          "cell": null,
+          "code": "E702",
+          "end_location": {
+            "column": 5,
+            "row": 66
+          },
+          "filename": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py",
+          "fix": null,
+          "location": {
+            "column": 4,
+            "row": 66
+          },
+          "message": "Multiple statements on one line (semicolon)",
+          "noqa_row": 66,
+          "severity": "error",
+          "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+        },
+        {
+          "cell": null,
+          "code": "E702",
+          "end_location": {
+            "column": 9,
+            "row": 66
+          },
+          "filename": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py",
+          "fix": null,
+          "location": {
+            "column": 8,
+            "row": 66
+          },
+          "message": "Multiple statements on one line (semicolon)",
+          "noqa_row": 66,
+          "severity": "error",
+          "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+        },
+        {
+          "cell": null,
+          "code": "E741",
+          "end_location": {
+            "column": 6,
+            "row": 69
+          },
+          "filename": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py",
+          "fix": null,
+          "location": {
+            "column": 5,
+            "row": 69
+          },
+          "message": "Ambiguous variable name: `l`",
+          "noqa_row": 69,
+          "severity": "error",
+          "url": "https://docs.astral.sh/ruff/rules/ambiguous-variable-name"
+        },
+        {
+          "cell": null,
+          "code": "E722",
+          "end_location": {
+            "column": 11,
+            "row": 84
+          },
+          "filename": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py",
+          "fix": null,
+          "location": {
+            "column": 5,
+            "row": 84
+          },
+          "message": "Do not use bare `except`",
+          "noqa_row": 84,
+          "severity": "error",
+          "url": "https://docs.astral.sh/ruff/rules/bare-except"
+        }
+      ]
+    }
+  },
+  {
+    "metric_id": "M6",
+    "metric_name": "Dead Code",
+    "tool": "Vulture",
+    "status": "completed",
+    "value": 23,
+    "details": {
+      "unused_items": [
+        "test_bad_code.py:8: unused import 'json' (90% confidence)",
+        "test_bad_code.py:13: unused variable 'API_KEY' (60% confidence)",
+        "test_bad_code.py:14: unused variable 'DB_PASSWORD' (60% confidence)",
+        "test_bad_code.py:16: unused function 'unused_helper' (60% confidence)",
+        "test_bad_code.py:19: unused function 'process_data' (60% confidence)",
+        "test_bad_code.py:66: unused variable 'z' (60% confidence)",
+        "test_bad_code.py:67: unused function 'badlyNamedFunction' (60% confidence)",
+        "test_bad_code.py:68: unused import 're' (90% confidence)",
+        "test_bad_code.py:69: unused variable 'l' (60% confidence)",
+        "test_bad_code.py:77: unused function 'mutable_default' (60% confidence)",
+        "test_bad_code.py:81: unused function 'bare_except' (60% confidence)",
+        "test_bad_code.py:87: unused function 'unsafe_deserialize' (60% confidence)",
+        "test_bad_code.py:90: unused function 'run_command' (60% confidence)",
+        "test_bad_code.py:94: unused function 'weak_hash' (60% confidence)",
+        "test_bad_code.py:97: unused function 'get_user' (60% confidence)",
+        "test_bad_code.py:101: unused function 'calculate_area_v1' (60% confidence)",
+        "test_bad_code.py:109: unused function 'calculate_area_v2' (60% confidence)",
+        "test_bad_code.py:117: unused function 'no_docs_function_a' (60% confidence)",
+        "test_bad_code.py:120: unused function 'no_docs_function_b' (60% confidence)",
+        "test_bad_code.py:123: unused function 'no_docs_function_c' (60% confidence)",
+        "test_bad_code.py:126: unused class 'UndocumentedClass' (60% confidence)",
+        "test_bad_code.py:127: unused method 'method_a' (60% confidence)",
+        "test_bad_code.py:129: unused method 'method_b' (60% confidence)"
+      ]
+    }
+  },
+  {
+    "metric_id": "M7",
+    "metric_name": "Code Duplication",
+    "tool": "Pylint (R0801)",
+    "status": "completed",
+    "value": 0,
+    "details": {
+      "findings": []
+    }
+  },
+  {
+    "metric_id": "M8",
+    "metric_name": "Type Errors",
+    "tool": "Mypy",
+    "status": "completed",
+    "value": 2,
+    "details": {
+      "errors": [
+        "test_bad_code.py:75: error: Argument 1 to \"add_numbers\" has incompatible type \"str\"; expected \"int\"  [arg-type]",
+        "test_bad_code.py:75: error: Argument 2 to \"add_numbers\" has incompatible type \"str\"; expected \"int\"  [arg-type]"
+      ]
+    }
+  },
+  {
+    "metric_id": "M9",
+    "metric_name": "Docstring Coverage",
+    "tool": "Interrogate",
+    "status": "completed",
+    "value": 5.3,
+    "details": {
+      "full_output": "========= Coverage for /Users/shreeyakalidindi/Desktop/quality_agent/ ==========\n----------------------------------- Summary ------------------------------------\n| Name                     |      Total |      Miss |      Cover |      Cover% |\n|--------------------------|------------|-----------|------------|-------------|\n| test_bad_code.py         |         19 |        18 |          1 |          5% |\n|--------------------------|------------|-----------|------------|-------------|\n| TOTAL                    |         19 |        18 |          1 |        5.3% |\n---------------- RESULT: FAILED (minimum: 80.0%, actual: 5.3%) -----------------"
+    }
+  },
+  {
+    "metric_id": "M10",
+    "metric_name": "Bandit Security Findings",
+    "tool": "Bandit",
+    "status": "completed",
+    "value": 9,
+    "details": {
+      "by_severity": {
+        "LOW": 4,
+        "MEDIUM": 2,
+        "HIGH": 3
+      },
+      "findings": [
+        {
+          "code": "8 import json\n9 import pickle\n10 import subprocess\n",
+          "col_offset": 0,
+          "end_col_offset": 13,
+          "filename": "./test_bad_code.py",
+          "issue_confidence": "HIGH",
+          "issue_cwe": {
+            "id": 502,
+            "link": "https://cwe.mitre.org/data/definitions/502.html"
+          },
+          "issue_severity": "LOW",
+          "issue_text": "Consider possible security implications associated with pickle module.",
+          "line_number": 9,
+          "line_range": [
+            9
+          ],
+          "more_info": "https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_imports.html#b403-import-pickle",
+          "test_id": "B403",
+          "test_name": "blacklist"
+        },
+        {
+          "code": "9 import pickle\n10 import subprocess\n11 import hashlib\n",
+          "col_offset": 0,
+          "end_col_offset": 17,
+          "filename": "./test_bad_code.py",
+          "issue_confidence": "HIGH",
+          "issue_cwe": {
+            "id": 78,
+            "link": "https://cwe.mitre.org/data/definitions/78.html"
+          },
+          "issue_severity": "LOW",
+          "issue_text": "Consider possible security implications associated with the subprocess module.",
+          "line_number": 10,
+          "line_range": [
+            10
+          ],
+          "more_info": "https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_imports.html#b404-import-subprocess",
+          "test_id": "B404",
+          "test_name": "blacklist"
+        },
+        {
+          "code": "13 API_KEY = \"sk-1234567890abcdef1234567890abcdef\"\n14 DB_PASSWORD = \"super_secret_password_123\"\n15 \n",
+          "col_offset": 14,
+          "end_col_offset": 41,
+          "filename": "./test_bad_code.py",
+          "issue_confidence": "MEDIUM",
+          "issue_cwe": {
+            "id": 259,
+            "link": "https://cwe.mitre.org/data/definitions/259.html"
+          },
+          "issue_severity": "LOW",
+          "issue_text": "Possible hardcoded password: 'super_secret_password_123'",
+          "line_number": 14,
+          "line_range": [
+            14
+          ],
+          "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html",
+          "test_id": "B105",
+          "test_name": "hardcoded_password_string"
+        },
+        {
+          "code": "83         x = 1 / 0\n84     except:\n85         pass\n86 \n",
+          "col_offset": 4,
+          "end_col_offset": 12,
+          "filename": "./test_bad_code.py",
+          "issue_confidence": "HIGH",
+          "issue_cwe": {
+            "id": 703,
+            "link": "https://cwe.mitre.org/data/definitions/703.html"
+          },
+          "issue_severity": "LOW",
+          "issue_text": "Try, Except, Pass detected.",
+          "line_number": 84,
+          "line_range": [
+            84,
+            85
+          ],
+          "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b110_try_except_pass.html",
+          "test_id": "B110",
+          "test_name": "try_except_pass"
+        },
+        {
+          "code": "87 def unsafe_deserialize(data):\n88     return pickle.loads(data)\n89 \n",
+          "col_offset": 11,
+          "end_col_offset": 29,
+          "filename": "./test_bad_code.py",
+          "issue_confidence": "HIGH",
+          "issue_cwe": {
+            "id": 502,
+            "link": "https://cwe.mitre.org/data/definitions/502.html"
+          },
+          "issue_severity": "MEDIUM",
+          "issue_text": "Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue.",
+          "line_number": 88,
+          "line_range": [
+            88
+          ],
+          "more_info": "https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b301-pickle",
+          "test_id": "B301",
+          "test_name": "blacklist"
+        },
+        {
+          "code": "90 def run_command(user_input):\n91     os.system(user_input)\n92     subprocess.call(user_input, shell=True)\n",
+          "col_offset": 4,
+          "end_col_offset": 25,
+          "filename": "./test_bad_code.py",
+          "issue_confidence": "HIGH",
+          "issue_cwe": {
+            "id": 78,
+            "link": "https://cwe.mitre.org/data/definitions/78.html"
+          },
+          "issue_severity": "HIGH",
+          "issue_text": "Starting a process with a shell, possible injection detected, security issue.",
+          "line_number": 91,
+          "line_range": [
+            91
+          ],
+          "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b605_start_process_with_a_shell.html",
+          "test_id": "B605",
+          "test_name": "start_process_with_a_shell"
+        },
+        {
+          "code": "91     os.system(user_input)\n92     subprocess.call(user_input, shell=True)\n93 \n",
+          "col_offset": 4,
+          "end_col_offset": 43,
+          "filename": "./test_bad_code.py",
+          "issue_confidence": "HIGH",
+          "issue_cwe": {
+            "id": 78,
+            "link": "https://cwe.mitre.org/data/definitions/78.html"
+          },
+          "issue_severity": "HIGH",
+          "issue_text": "subprocess call with shell=True identified, security issue.",
+          "line_number": 92,
+          "line_range": [
+            92
+          ],
+          "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b602_subprocess_popen_with_shell_equals_true.html",
+          "test_id": "B602",
+          "test_name": "subprocess_popen_with_shell_equals_true"
+        },
+        {
+          "code": "94 def weak_hash(password):\n95     return hashlib.md5(password.encode()).hexdigest()\n96 \n",
+          "col_offset": 11,
+          "end_col_offset": 41,
+          "filename": "./test_bad_code.py",
+          "issue_confidence": "HIGH",
+          "issue_cwe": {
+            "id": 327,
+            "link": "https://cwe.mitre.org/data/definitions/327.html"
+          },
+          "issue_severity": "HIGH",
+          "issue_text": "Use of weak MD5 hash for security. Consider usedforsecurity=False",
+          "line_number": 95,
+          "line_range": [
+            95
+          ],
+          "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b324_hashlib.html",
+          "test_id": "B324",
+          "test_name": "hashlib"
+        },
+        {
+          "code": "97 def get_user(db, username):\n98     query = \"SELECT * FROM users WHERE name = '\" + username + \"'\"\n99     return db.execute(query)\n",
+          "col_offset": 12,
+          "end_col_offset": 48,
+          "filename": "./test_bad_code.py",
+          "issue_confidence": "LOW",
+          "issue_cwe": {
+            "id": 89,
+            "link": "https://cwe.mitre.org/data/definitions/89.html"
+          },
+          "issue_severity": "MEDIUM",
+          "issue_text": "Possible SQL injection vector through string-based query construction.",
+          "line_number": 98,
+          "line_range": [
+            98
+          ],
+          "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b608_hardcoded_sql_expressions.html",
+          "test_id": "B608",
+          "test_name": "hardcoded_sql_expressions"
+        }
+      ]
+    }
+  },
+  {
+    "metric_id": "M11",
+    "metric_name": "Semgrep Security Patterns",
+    "tool": "Semgrep",
+    "status": "completed",
+    "value": 2,
+    "details": {
+      "by_severity": {
+        "INFO": 0,
+        "WARNING": 1,
+        "ERROR": 1
+      },
+      "findings": [
+        {
+          "check_id": "python.lang.security.deserialization.pickle.avoid-pickle",
+          "path": "test_bad_code.py",
+          "start": {
+            "line": 88,
+            "col": 12,
+            "offset": 2653
+          },
+          "end": {
+            "line": 88,
+            "col": 30,
+            "offset": 2671
+          },
+          "extra": {
+            "message": "Avoid using `pickle`, which is known to lead to code execution vulnerabilities. When unpickling, the serialized data could be manipulated to run arbitrary code. Instead, consider serializing the relevant data as JSON or a similar text-based serialization format.",
+            "metadata": {
+              "owasp": [
+                "A08:2017 - Insecure Deserialization",
+                "A08:2021 - Software and Data Integrity Failures",
+                "A08:2025 - Software or Data Integrity Failures"
+              ],
+              "cwe": [
+                "CWE-502: Deserialization of Untrusted Data"
+              ],
+              "references": [
+                "https://docs.python.org/3/library/pickle.html"
+              ],
+              "category": "security",
+              "technology": [
+                "python"
+              ],
+              "cwe2022-top25": true,
+              "cwe2021-top25": true,
+              "subcategory": [
+                "audit"
+              ],
+              "likelihood": "LOW",
+              "impact": "MEDIUM",
+              "confidence": "LOW",
+              "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+              "vulnerability_class": [
+                "Insecure Deserialization "
+              ],
+              "source": "https://semgrep.dev/r/python.lang.security.deserialization.pickle.avoid-pickle",
+              "shortlink": "https://sg.run/OPwB"
+            },
+            "severity": "WARNING",
+            "fingerprint": "requires login",
+            "lines": "requires login",
+            "validation_state": "NO_VALIDATOR",
+            "engine_kind": "OSS"
+          }
+        },
+        {
+          "check_id": "python.lang.security.audit.subprocess-shell-true.subprocess-shell-true",
+          "path": "test_bad_code.py",
+          "start": {
+            "line": 92,
+            "col": 39,
+            "offset": 2766
+          },
+          "end": {
+            "line": 92,
+            "col": 43,
+            "offset": 2770
+          },
+          "extra": {
+            "message": "Found 'subprocess' function 'call' with 'shell=True'. This is dangerous because this call will spawn the command using a shell process. Doing so propagates current shell settings and variables, which makes it much easier for a malicious actor to execute commands. Use 'shell=False' instead.",
+            "fix": "False",
+            "metadata": {
+              "source-rule-url": "https://bandit.readthedocs.io/en/latest/plugins/b602_subprocess_popen_with_shell_equals_true.html",
+              "owasp": [
+                "A01:2017 - Injection",
+                "A03:2021 - Injection",
+                "A05:2025 - Injection"
+              ],
+              "cwe": [
+                "CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')"
+              ],
+              "references": [
+                "https://stackoverflow.com/questions/3172470/actual-meaning-of-shell-true-in-subprocess",
+                "https://docs.python.org/3/library/subprocess.html"
+              ],
+              "category": "security",
+              "technology": [
+                "python"
+              ],
+              "cwe2022-top25": true,
+              "cwe2021-top25": true,
+              "subcategory": [
+                "secure default"
+              ],
+              "likelihood": "HIGH",
+              "impact": "LOW",
+              "confidence": "MEDIUM",
+              "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+              "vulnerability_class": [
+                "Command Injection"
+              ],
+              "source": "https://semgrep.dev/r/python.lang.security.audit.subprocess-shell-true.subprocess-shell-true",
+              "shortlink": "https://sg.run/J92w"
+            },
+            "severity": "ERROR",
+            "fingerprint": "requires login",
+            "lines": "requires login",
+            "validation_state": "NO_VALIDATOR",
+            "engine_kind": "OSS"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "metric_id": "M12",
+    "metric_name": "OWASP Top 10 Hits",
+    "tool": "Semgrep",
+    "status": "completed",
+    "value": 3,
+    "details": {
+      "findings": [
+        {
+          "check_id": "python.lang.security.audit.subprocess-shell-true.subprocess-shell-true",
+          "path": "test_bad_code.py",
+          "start": {
+            "line": 92,
+            "col": 39,
+            "offset": 2766
+          },
+          "end": {
+            "line": 92,
+            "col": 43,
+            "offset": 2770
+          },
+          "extra": {
+            "message": "Found 'subprocess' function 'call' with 'shell=True'. This is dangerous because this call will spawn the command using a shell process. Doing so propagates current shell settings and variables, which makes it much easier for a malicious actor to execute commands. Use 'shell=False' instead.",
+            "fix": "False",
+            "metadata": {
+              "source-rule-url": "https://bandit.readthedocs.io/en/latest/plugins/b602_subprocess_popen_with_shell_equals_true.html",
+              "owasp": [
+                "A01:2017 - Injection",
+                "A03:2021 - Injection",
+                "A05:2025 - Injection"
+              ],
+              "cwe": [
+                "CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')"
+              ],
+              "references": [
+                "https://stackoverflow.com/questions/3172470/actual-meaning-of-shell-true-in-subprocess",
+                "https://docs.python.org/3/library/subprocess.html"
+              ],
+              "category": "security",
+              "technology": [
+                "python"
+              ],
+              "cwe2022-top25": true,
+              "cwe2021-top25": true,
+              "subcategory": [
+                "secure default"
+              ],
+              "likelihood": "HIGH",
+              "impact": "LOW",
+              "confidence": "MEDIUM",
+              "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+              "vulnerability_class": [
+                "Command Injection"
+              ],
+              "source": "https://semgrep.dev/r/python.lang.security.audit.subprocess-shell-true.subprocess-shell-true",
+              "shortlink": "https://sg.run/J92w"
+            },
+            "severity": "ERROR",
+            "fingerprint": "requires login",
+            "lines": "requires login",
+            "validation_state": "NO_VALIDATOR",
+            "engine_kind": "OSS"
+          }
+        },
+        {
+          "check_id": "python.lang.security.insecure-hash-algorithms-md5.insecure-hash-algorithm-md5",
+          "path": "test_bad_code.py",
+          "start": {
+            "line": 95,
+            "col": 12,
+            "offset": 2809
+          },
+          "end": {
+            "line": 95,
+            "col": 42,
+            "offset": 2839
+          },
+          "extra": {
+            "message": "Detected MD5 hash algorithm which is considered insecure. MD5 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead.",
+            "metadata": {
+              "source-rule-url": "https://github.com/PyCQA/bandit/blob/d5f8fa0d89d7b11442fc6ec80ca42953974354c8/bandit/blacklists/calls.py#L59",
+              "cwe": [
+                "CWE-327: Use of a Broken or Risky Cryptographic Algorithm"
+              ],
+              "owasp": [
+                "A03:2017 - Sensitive Data Exposure",
+                "A02:2021 - Cryptographic Failures",
+                "A04:2025 - Cryptographic Failures"
+              ],
+              "bandit-code": "B303",
+              "asvs": {
+                "control_id": "6.2.2 Insecure Custom Algorithm",
+                "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x14-V6-Cryptography.md#v62-algorithms",
+                "section": "V6 Stored Cryptography Verification Requirements",
+                "version": "4"
+              },
+              "references": [
+                "https://www.schneier.com/blog/archives/2012/10/when_will_we_se.html",
+                "https://www.trendmicro.com/vinfo/us/security/news/vulnerabilities-and-exploits/sha-1-collision-signals-the-end-of-the-algorithm-s-viability",
+                "http://2012.sharcs.org/slides/stevens.pdf",
+                "https://pycryptodome.readthedocs.io/en/latest/src/hash/sha3_256.html"
+              ],
+              "category": "security",
+              "technology": [
+                "python"
+              ],
+              "subcategory": [
+                "vuln"
+              ],
+              "likelihood": "LOW",
+              "impact": "MEDIUM",
+              "confidence": "MEDIUM",
+              "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+              "vulnerability_class": [
+                "Cryptographic Issues"
+              ],
+              "source": "https://semgrep.dev/r/python.lang.security.insecure-hash-algorithms-md5.insecure-hash-algorithm-md5",
+              "shortlink": "https://sg.run/vYrY"
+            },
+            "severity": "WARNING",
+            "fingerprint": "requires login",
+            "lines": "requires login",
+            "validation_state": "NO_VALIDATOR",
+            "engine_kind": "OSS"
+          }
+        },
+        {
+          "check_id": "python.lang.security.audit.md5-used-as-password.md5-used-as-password",
+          "path": "test_bad_code.py",
+          "start": {
+            "line": 95,
+            "col": 12,
+            "offset": 2809
+          },
+          "end": {
+            "line": 95,
+            "col": 54,
+            "offset": 2851
+          },
+          "extra": {
+            "message": "It looks like MD5 is used as a password hash. MD5 is not considered a secure password hash because it can be cracked by an attacker in a short amount of time. Use a suitable password hashing function such as scrypt. You can use `hashlib.scrypt`.",
+            "metadata": {
+              "cwe": [
+                "CWE-327: Use of a Broken or Risky Cryptographic Algorithm"
+              ],
+              "owasp": [
+                "A03:2017 - Sensitive Data Exposure",
+                "A02:2021 - Cryptographic Failures",
+                "A04:2025 - Cryptographic Failures"
+              ],
+              "references": [
+                "https://tools.ietf.org/html/rfc6151",
+                "https://crypto.stackexchange.com/questions/44151/how-does-the-flame-malware-take-advantage-of-md5-collision",
+                "https://pycryptodome.readthedocs.io/en/latest/src/hash/sha3_256.html",
+                "https://security.stackexchange.com/questions/211/how-to-securely-hash-passwords",
+                "https://github.com/returntocorp/semgrep-rules/issues/1609",
+                "https://docs.python.org/3/library/hashlib.html#hashlib.scrypt"
+              ],
+              "category": "security",
+              "technology": [
+                "pycryptodome",
+                "hashlib",
+                "md5"
+              ],
+              "subcategory": [
+                "vuln"
+              ],
+              "likelihood": "HIGH",
+              "impact": "LOW",
+              "confidence": "MEDIUM",
+              "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+              "vulnerability_class": [
+                "Cryptographic Issues"
+              ],
+              "source": "https://semgrep.dev/r/python.lang.security.audit.md5-used-as-password.md5-used-as-password",
+              "shortlink": "https://sg.run/5DwD"
+            },
+            "severity": "WARNING",
+            "fingerprint": "requires login",
+            "lines": "requires login",
+            "validation_state": "NO_VALIDATOR",
+            "engine_kind": "OSS"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "metric_id": "M13",
+    "metric_name": "Hardcoded Secrets",
+    "tool": "detect-secrets",
+    "status": "completed",
+    "value": 2,
+    "details": {
+      "secrets": [
+        {
+          "type": "Secret Keyword",
+          "line": 13,
+          "file": "test_bad_code.py"
+        },
+        {
+          "type": "Secret Keyword",
+          "line": 14,
+          "file": "test_bad_code.py"
+        }
+      ]
+    }
+  },
+  {
+    "metric_id": "M14",
+    "metric_name": "Dependency CVEs",
+    "tool": "pip-audit",
+    "status": "completed",
+    "value": 0,
+    "details": {
+      "vulnerabilities": []
+    }
+  },
+  {
+    "metric_id": "M15",
+    "metric_name": "Bug-Prone Patterns (Bugbear)",
+    "tool": "Ruff",
+    "status": "completed",
+    "value": 1,
+    "details": {
+      "findings": [
+        {
+          "cell": null,
+          "code": "B006",
+          "end_location": {
+            "column": 29,
+            "row": 77
+          },
+          "filename": "/Users/shreeyakalidindi/Desktop/quality_agent/test_bad_code.py",
+          "fix": {
+            "applicability": "unsafe",
+            "edits": [
+              {
+                "content": "None",
+                "end_location": {
+                  "column": 29,
+                  "row": 77
+                },
+                "location": {
+                  "column": 27,
+                  "row": 77
+                }
+              },
+              {
+                "content": "    if items is None:\n        items = []\n",
+                "end_location": {
+                  "column": 1,
+                  "row": 78
+                },
+                "location": {
+                  "column": 1,
+                  "row": 78
+                }
+              }
+            ],
+            "message": "Replace with `None`; initialize within function"
+          },
+          "location": {
+            "column": 27,
+            "row": 77
+          },
+          "message": "Do not use mutable data structures for argument defaults",
+          "noqa_row": 77,
+          "severity": "error",
+          "url": "https://docs.astral.sh/ruff/rules/mutable-argument-default"
+        }
+      ]
+    }
+  },
+  {
+    "metric_id": "M16",
+    "metric_name": "Compilation Check",
+    "tool": "py_compile",
+    "status": "completed",
+    "value": true,
+    "details": {
+      "error_message": null
+    }
+  }
+]

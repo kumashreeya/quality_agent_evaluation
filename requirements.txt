@@ -1,0 +1,16 @@
+# Guidelines RAG Pipeline — Dependencies
+# Install: pip install -r requirements.txt --break-system-packages
+
+# Embedding + Reranking
+sentence-transformers>=3.0.0
+torch>=2.0.0
+
+# Vector store
+chromadb>=0.5.0
+
+# PDF extraction (markdown-aware)
+pymupdf4llm>=0.0.10
+pymupdf>=1.24.0
+
+# BM25 sparse retrieval
+rank-bm25>=0.2.2
